@@ -49,7 +49,16 @@ You now have a local copy but you still have some further setup to do. Use [the 
 ```
 
 ###Create a topic branch for your work
-If you have only one quick edit to make it is easy enough to make the edit directly in your repository but in most cases I recommend a branch. Branches in GIT are cheap, allow an easy rollback to the original, and in general make life a little bit easier. When you cloned your repository, it automatically created a branch called "master". Let's assume an update of Johann Andre's Sonatine:
+When you created a fork of the remote repository, GIT created a default branch named _master_. You should strive to keep the _master_ branch a true mirror of the remote repository. This is best done by employing branches. The process of a complete edit session is,
+
+1. Create a branch
+2. Switch to that branch
+3. Update and test one or more lilypond files
+4. Commit your changes
+5. Using GIT, push your branch to your origin
+6. Issue a pull request
+
+Let's assume an update of Johann Andre's Sonatine. Here are the first 2 steps:
 
 ```bash
     $ git branch AndreJ-updates
@@ -67,3 +76,16 @@ Once you are _in_ a branch all of the work you do is visible only in that branch
 ```
 
 Your last step is to go to your GITHUB account and issue the pull request to The-Mutopia-Project-Master.
+
+**Note**: If you were to create edit and push another file while you are in the branch you just pushed, a subsequent pull request will cause this edit to be merged with your previous pull request if it is still outstanding.
+
+##Keeping your local repository current
+You will want to occasionally synchronize your local repository to the remote main. This is done with the following set of git commands.
+
+```bash
+    $ git checkout master
+    $ git fetch upstream
+    $ git merge upstream/master
+```
+
+Be careful not to merge from upstream into one of your working branches. The second 2 commands (fetch/merge) can be done at the same time with 'git pull' but I prefer the single commands.
