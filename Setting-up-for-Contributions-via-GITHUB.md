@@ -75,9 +75,23 @@ Once you are _in_ a branch all of the work you do is visible only in that branch
     $ git push origin AndreJ-updates
 ```
 
-Your last step is to go to your GITHUB account and issue the pull request to The-Mutopia-Project-Master.
+###Pushing
+Once you are _in_ a branch all of the work you do is visible only in that branch. If you decide against the changes, you can simply delete the branch. If the work gets complicated or something else comes up you can create another branch off the master and work on that without affecting other branches. Once you have completed your update and tested your changes, you commit the file and push it to _your_ GITHUB master:
 
-**Note**: If you were to create edit and push another file while you are in the branch you just pushed, a subsequent pull request will cause this edit to be merged with your previous pull request if it is still outstanding.
+```bash
+    $ git commit andre-sonatine.ly
+    <enter the log file comment>
+    $ git push origin AndreJ-updates
+```
+
+Your last step is to go to your GITHUB account and issue the pull request to The-Mutopia-Project-Master, specifying your branch in the request. It is recommended that you keep the branch around until the pull request has been processed. Deleting the branch is a 2-step process --- delete the local branch, delete the origin branch by pushing:
+
+```bash
+    $ git branch -d AndreJ-updates
+    $ git push origin :AndreJ-updates
+```
+
+**Note**: If you were to create, edit, and push another file while you are in the branch you just pushed, a subsequent pull request will cause this edit to be merged with your previous pull request if it is still outstanding. Remember that branches are cheap and making each change in its own branch will prevent pulls from being merged.
 
 ##Keeping your local repository current
 You will want to occasionally synchronize your local repository to the remote main. This is done with the following set of git commands.
