@@ -29,6 +29,7 @@ when checking in your contributions and will appear in the log files.
 ```bash
 $ git config --global user.name "John Doe"
 $ git config --global user.email "johndoe@whatever.com"
+```
 
 or whatever obfuscation you desire. For example
 
