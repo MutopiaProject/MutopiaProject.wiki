@@ -77,8 +77,9 @@ Once you are _in_ a branch all of the work you do is visible only in that branch
 
 ```bash
 $ git commit whatever.ly
-$ enter commit comment for the log file>
 ```
+
+You will be prompted to enter a message to describe your changes.
 
 ###Pushing
 Once you have completed your update, tested your changes, and committed the file, you are ready to push your changes to _your_ GITHUB master. Make sure you are in your devo-test branch before pushing:
@@ -88,14 +89,16 @@ $ git branch -v
 $ git checkout devo-test # if necessary
 $ git push origin devo-test
 ```
-Notice that the push is to your origin, not the upstream repository (which you probably don't have push access to anyway.) The above push command moves all the changes you made in _devo-test_ and recreates the branch and changes in your GITHUB repository.
+Notice that the push is to **your** origin, **not** the upstream repository (which you probably don't have push access to anyway.) The above push command moves all the changes you made in _devo-test_ and recreates the branch and changes in your GITHUB repository.
+
+**Note for first-timers**: It is important (in this workflow) **not** to merge your changes into your repository's master.
 
 Your last step is to go to your GITHUB account and issue the pull request to The-Mutopia-Project-Master, specifying your branch in the request.
 
 All done. Thanks!
 
 ##Cleaning up
-Once your pull request has been reviewed and processed, your changes will be merged into The-Mutopia-Project master repository. The next time you synchronize your repository master with the project repository, these changes should be pulled into your local repository.
+Once your pull request has been reviewed and processed, your changes will be merged into The-Mutopia-Project master repository. The next time you synchronize your repository master with the project repository (the first step of our workflow), your processed changes will be pulled into your local repository.
 
 ###Deleting your topic branch
 Obviously destructive, it is recommended that you keep the branch around until the pull request has been processed.
