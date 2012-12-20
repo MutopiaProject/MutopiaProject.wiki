@@ -1,3 +1,4 @@
+
 #Updating Lilypond files for the Mutopia Project
 
 As the Mutopia Project grows, so does the job of maintenance, and
@@ -6,7 +7,7 @@ possible. The goal _is not_ to keep all Mutopia files at the current
 stable release version of Lilypond, the goal is to have our archive
 use as few Lilypond releases as possible.
 
-This wiki hopes to give you some idea of the goals, requirements, and
+This wiki article hopes to give you some idea of the goals, requirements, and
 mechanics of maintenance.
 
 ##The goal of your update session
@@ -35,34 +36,94 @@ that up with the original typesetter by email.
 * A GITHUB account and local git application
 * [Optional] A copy of _Music Notation, A Manual of Modern Practice_, by Gardner Read.
 
-##The Mechanics of updating music for Mutopia
+#The Mechanics of updating music for Mutopia
 
-So as not to waste your time, here is the obvious first step you
-should take: use the convert-ly command from your lilypond
-distribution to update the file and, if successful, run lilypond on
-it. If the original is old, warnings are to be expected, if very old,
-errors are likely. Without errors, at least you will have a PDF that
-you can compare to the original archived on Mutopia. If after
-conversion lilypond fails to compile the file, be sure to take a look
-at the messages from the convert-ly utility.
+Updating lilypond files that are not your own can be challenging. I
+would recommend sticking with your music for the instrument you are
+comfortable with and then try other scores when you are familiar with
+the process.
 
-Another obvious statement: This process cannot be scripted because it
-is necessary to visually compare the updated score to the original.
+This is a learning process. If you have contributed some updates,
+please feel free to modify this article with your experience.
 
-Enough of the obvious stuff. Here are some sections that attempt to
-address issues you are likely to run into.
+The following steps assume you are working within a branch of your
+cloned repository.
 
-###Mutopia Headers
-[TBD]
+##Early steps
 
-###Page width
-[TBD]
+The first and most obvious step is to have lilypond do some heavy
+lifting for you. The convert-ly utility will do its best to up-rev the
+score. On very old files it will convert the file encoding to UTF-8.
 
-###Vertical spacing
-[TBD]
+```bash
+$ convert-ly score.ly
+$ convert-ly --edit score.ly   # to modify in-place
+```
 
-###Dynamics
-[TBD]
+**A Quick GIT Note:** Since you are working in a branch of your cloned
+repository, if you need to revert the file back to its original you
+can use the following command:
 
-##Hints and tips
-[TBD]
+```bash
+$ git checkout score.ly
+```
+
+If there were errors from convert-ly, it didn't write an output
+file. The most common error that prevents conversion is a lack of
+\version variable in the lilypond file. If this happens, try to take a
+guess at an old version using this command,
+
+```bash
+$ convert-ly --from 1.10.1  # didn't work?
+$ convert-ly --from 1.14.0  # try another
+$ convert-ly --edit --from 1.14.0
+```
+
+If there are warnings the convert-ly utility managed to generate a
+valid lilypond file but it will very likely need some work. The
+convert-ly process will annotate issues in the source for you but it
+would be a good idea to make a note of the warnings.
+
+Use git to see what convert-ly has done for you:
+```bash
+$ git diff score.ly
+```
+
+###Now for the hard part
+
+When you have lilypond creating a PDF for you, you have gotten far
+enough to inspect the score in a PDF viewer and compare it to the
+existing PDF for that score on Mutopia. If there are differences that
+appear to be correct musically, compare the file against the source
+or, if no source, a respected scan from IMSLP. Occasionally you get
+lucky and the visual comparison will be perfect but the older the file
+the unluckier you will be.
+
+###Mutopia headers
+
+Even if it compiles cleanly and looks like the original, you should
+still check the Mutopia header elements before you commit your
+changes. If you have a java run-time environment on your machine you
+can check the header consistency with this command,
+
+```bash
+$ java Mutopia -c score.ly
+```
+
+The details of getting a java run-time environment, setup,
+etc., are beyond the scope of this article. If you don't have java,
+you will simply have to this check visually. Review the rules at
+Mutopia.org for contributions. There are several fields that use
+standard keywords (composer, instrument, etc.) as a default
+(mutopiacomposer, mutopiainstrument, respectively).
+
++ mutopiacomposer field may need adjustment, especially on older scores
++ mutopiainstrument should be either a single instrument or list of
+instruments separated by commas.
++ source, if missing, will become 'Unknown'. If during your editing you
+find a reliable source that matches the original, please put it in.
++ More?
+
+###Random hints, tricks
+
+_n.b., This section requires input from your experience._
