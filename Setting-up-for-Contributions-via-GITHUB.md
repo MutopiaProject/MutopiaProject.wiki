@@ -1,5 +1,5 @@
 # Introduction
-[GIT](git-scm.org) is a source code management system (SCM) and GITHUB is a web-based tool for managing and sharing GIT repositories. SCM's are typically used for managing software projects but, due to the text-based nature of Lilypond, they work very nicely for this project. GITHUB help pages offer a substantial orientation to help you get started, this document is about a specific workflow for The Mutopia Project.
+[GIT](git-scm.org) is a source code management system (SCM) and GITHUB is a web-based tool for managing and sharing GIT repositories. SCM's are typically used for managing software projects but, due to the text-based nature of Lilypond, they work very nicely for this project. GITHUB help pages offer a substantial orientation to help you get started. This document is about a specific workflow for The Mutopia Project.
 
 The process of updating using GIT/GITHUB is fairly straightforward. Since you cannot write directly into The Mutopia Project repository, you fork your own copy, and then use GIT on your local machine to clone (reproduce) that repository on your home computer. The cloning process will recreate the entire directory hierarchy of the project. You then make edits locally, check them in, and when you are done you push them to your forked GITHUB repository. Once this is done you make a request to The-Mutopia-Project to pull your changes into the project's master repository.
 
@@ -21,17 +21,17 @@ $ git clone https://github.com/<your-name>/The-Mutopia-Project.git devo
 $ cd devo/The-Mutopia-Project
 ```
 
-The clone process may take some time depending on the speed of your internet connection. Note that your repository link is available from your repository page on GITHUB.
+The clone process may take some time depending on the speed of your internet connection. Note that your repository URL is available from your fork page on GITHUB.
 
-You now have a local copy but you still have some further setup to do. Use [the help files on GITHUB](https://help.github.com/) as a guide. For the following steps, your current working directory must somewhere in or under the repository folder. The following commands define an identity that will be used
-when checking in your contributions and will appear in the log files.
+You now have a local copy but you still have some further setup to do. Use [the help files on GITHUB](https://help.github.com/) as a guide. For the following steps, your current working directory must be somewhere under cloned repository folder. The following commands define an identity that will be used
+when committing your contributions and will appear in the log files.
 
 ```bash
 $ git config --global user.name "John Doe"
 $ git config --global user.email "johndoe@whatever.com"
 ```
 
-or whatever obfuscation you desire. For example
+or whatever obfuscation you desire. For example,
 
 ```bash
 $ git config --global user.email "johndoe at whatever dot com"
@@ -49,11 +49,11 @@ upstream	git@github.com:chrissawer/The-Mutopia-Project.git (fetch)
 ```
 
 #The Workflow
-Each time you work on a score, whether it is new or an update, you should follow this workflow:
+Each time you work on a score or a set of scores, you should follow this workflow:
 
 ![Mutopia Workflow](https://raw.github.com/glenl/mutils/master/images/mu_workflow.png)
 
-The first step (A) is to synchronize your _master_ The-Mutopia-Project _master_. A _topic branch_ is then created (B) so your work can take place separately from the _master_. While working in a branch you make whatever file changes you need to make (C), _committing_ all your changes when done. You then (D) _push_ your branch to your _origin_ (your GITHUB fork) and finish by (E) submitting a pull request, designating your topic branch as the source.
+The first step (**A**) is to synchronize your repository's master with the The-Mutopia-Project master. A _topic branch_ is then created (**B**) so your work can take place separately from the master branch. While working in a branch you make whatever file changes you need to make (**C**), committing all your changes when done. You then (**D**) push your branch to your fork on GITHUB and finish by (**E**) submitting a pull request, designating your topic branch as the source.
 
 ##Synchronize with your local repository
 Make sure you are in your master branch (not one of your topic branches), and fetch any upstream changes:
@@ -68,12 +68,13 @@ $ git merge upstream/master
 
 ```bash
 $ git checkout master
-$ git checkout -b devo-test
+$ git checkout -b update-1
 $ git branch -v # list your branches
 ```
+
 The first _git checkout_ command simply switches to the master, the second does double duty by creating the branch and switching to it.
 
-Once you are _in_ a branch all of the work you do is visible only in that branch. If you decide against the changes, you can simply delete the branch. If the work gets complicated or something else comes up you can create another branch off the master and work on that without affecting the devo-test branch. After making your changes, you commit your file into the branch of your repository
+Once you are _in_ a branch, all of the work you do is visible only in that branch. If you decide against the changes, you can simply delete the branch. If the work gets complicated or something else comes up you can create another branch off the master and work on that without affecting the update-1 branch. Once you have completed your work, you commit your file into the branch of your repository:
 
 ```bash
 $ git commit whatever.ly
@@ -82,16 +83,16 @@ $ git commit whatever.ly
 You will be prompted to enter a message to describe your changes.
 
 ###Pushing
-Once you have completed your update, tested your changes, and committed the file, you are ready to push your changes to _your_ GITHUB master. Make sure you are in your devo-test branch before pushing:
+After committing, the update-1 branch in your repository now contains your changes. (If you discover you need to make more changes, just repeat the edit-test-commit loop.) To prepare for getting your changes into the Mutopia Project master, you must first get them into your forked repository. This is done using the _git push_ command:
 
 ```bash
-$ git branch -v
-$ git checkout devo-test # if necessary
-$ git push origin devo-test
+$ git branch -v             # list branches
+$ git checkout update-1     # move into branch if necessary
+$ git push origin update-1  # push branch
 ```
-Notice that the push is to **your** origin, **not** the upstream repository (which you probably don't have push access to anyway.) The above push command moves all the changes you made in _devo-test_ and recreates the branch and changes in your GITHUB repository.
+Notice that the push is to **your** origin, **not** the upstream repository (which you probably don't have push access to anyway.) The above push command copies all the changes you made in _update-1_ and recreates the branch and changes in your GITHUB repository.
 
-**Note for first-timers**: It is important (in this workflow) **not** to merge your changes into your repository's master.
+**Note for first-timers**: It is important in this workflow **not** to merge your changes into your repository's master.
 
 Your last step is to go to your GITHUB account and issue the pull request to The-Mutopia-Project-Master, specifying your branch in the request.
 
@@ -103,15 +104,15 @@ Once your pull request has been reviewed and processed, your changes will be mer
 ###Deleting your topic branch
 Obviously destructive, it is recommended that you keep the branch around until the pull request has been processed.
 
-The first step is to delete the local branch,
+The first step is to delete the local topic branch,
 
 ```bash
-$ git branch -D devo-test
+$ git branch -D update-1
 ```
-To delete the branch on _your_ GITHUB repository,
+Then to delete the branch on your GITHUB repository,
 
 ```bash
-$ git push origin :devo-test
+$ git push origin :update-1
 ```
 
 #Notes
