@@ -36,4 +36,33 @@ upper = \relative c' {
   % ...
 ```
 
+###Separate structure from content
+Think of structure as how your sheet music looks and content as the music itself. The idea here is that you can make the lilypond music entry more readable if all it contains is music. The look of the 
+
+```code
+upperVoice = \relative c {
+  \set Score.markFormatter = #format-mark-box-alphabet
+  \mark \default
+  a8 e'16-2 a-3 c8-1^\markup{\smaller\italic "dolce"} e d,16 a'-2 d-4 f-1 |
+  a8 e'16-2 a-3 c8-1 e d,16 a'-2 d-4 f-1 |
+  ...
+```
+Might be coded better as,
+```code
+\layout {
+  \context {
+    \Score
+    markFormatter = #format-mark-box-alphabet
+  }
+}
+dolce = {\markup{\smaller\italic "dolce"}}
+
+upperVoice = \relative c {
+  \mark \default
+  a8 e'16-2 a-3 c8-1^\dolce e d,16 a'-2 d-4 f-1 |
+  ...
+```
+If you change your mind later, you are not editing music to change the rehearsal mark format or the font size for the _dolce_ markup.
+
+
 _n.b. Article in progress, please feel free to help_
