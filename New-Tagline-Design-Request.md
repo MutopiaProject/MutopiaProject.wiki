@@ -17,3 +17,4 @@ We've decided it is time to update the current design.
   * The title _Mutopia Project_.  The title word _Mutopia_ at no less than _x_ point font.
  * All text must be rendered with fixed fontsize.
  * Height not to exceed _x_ millimiters.  Width not to exceed _y_ millimeters.
+ * Image inclusion restricted to EPS version from [official CC markers](http://creativecommons.org/about/downloads)
