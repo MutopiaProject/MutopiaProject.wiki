@@ -8,7 +8,7 @@ We've decided it is time to update the current design.
 * Maintain across-the-board usage
 * Maintain support for [_CC-by_](http://creativecommons.org/licenses/by/3.0/), [_CC-by-sa_](http://creativecommons.org/licenses/by-sa/3.0/) copyright, and [_Public Domain_](http://creativecommons.org/about/pdm) markings.
 
-## Constraints
+## Limitations, constraints, requirements...
  * Unless otherwise specified, minimum 7-point font.
  * Includes the Mutopia information fields:
   * Name of copyright owner: up to _x_ millimeters in length.  Content comes from the _\maintainer_ field.
@@ -17,4 +17,4 @@ We've decided it is time to update the current design.
   * The title _Mutopia Project_.  The title word _Mutopia_ at no less than _x_ point font.
  * All text must be rendered with fixed fontsize.
  * Height not to exceed _x_ millimiters.  Width not to exceed _y_ millimeters.
- * Image inclusion restricted to EPS version from [official CC markers](http://creativecommons.org/about/downloads)
+ * Image inclusion (if any) limited to .eps versions from [official CC markers](http://creativecommons.org/about/downloads)
