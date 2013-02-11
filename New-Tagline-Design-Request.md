@@ -6,7 +6,7 @@ We've decided it is time to update the current design.
 * Enhance appearance, clarity, and readability
 * Enhance discreetness
 * Maintain across-the-board usage
-* Maintain support for _Public Domain_, _CC-by_, and _CC-by-sa_ copyright markings.
+* Maintain support for [_CC-by_](http://creativecommons.org/licenses/by/3.0/), [_CC-by-sa_](http://creativecommons.org/licenses/by-sa/3.0/) copyright, and [_Public Domain_](http://creativecommons.org/about/pdm) markings.
 
 ## Constraints
  * Unless otherwise specified, minimum 7-point font.
