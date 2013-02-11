@@ -1,6 +1,6 @@
 # Mutopia Project Tagline Redesign
 ## Summary
-Scores from The Mutopia Project use automatically-formatted taglines to display copyright status, cataloging and identifying information, an short usage statement.
+Scores from The Mutopia Project use automatically-formatted taglines to display copyright status, cataloging and identifying information, and a statement about usage.
 We've decided it is time to update the current design.
 ## Objectives of tagline redesign
 * Enhance appearance, clarity, and readability
