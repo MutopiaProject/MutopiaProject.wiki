@@ -28,6 +28,6 @@ It's time to update the current design!
 ## How to submit a new tagline proposal
 1. Download the sample file of our current taglines: [2012-mutopia-taglines.ly](https://gist.github.com/dominicus/4759526)
 1. You can also download a PDF sample of all three existing taglines for reference: [2012-mutopia-taglines.pdf](https://docs.google.com/file/d/0Bym2oAyifCxmSG5lNVZ0RGozNms/edit?usp=sharing)
-The following steps require you to have or create a (free) github account:
-1. Once you're ready to submit an alternative tagline for consideration, upload your updated Lilypond code into a [Github Gist](https://gist.github.com/).
-1. 
+1. The following steps require you to have or create a (free) [github](https://github.com/) account:
+1. Once you're ready to submit an alternative tagline for consideration, upload your updated Lilypond code into a [github Gist](https://gist.github.com/).
+1. Add a hyperlink to your Gist to our _New Tagline Design_ issue tracker.
