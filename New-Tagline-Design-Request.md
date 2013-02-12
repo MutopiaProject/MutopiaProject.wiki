@@ -9,17 +9,18 @@ We've decided it is time to update the current design.
 * Maintain support for [_CC-by_](http://creativecommons.org/licenses/by/3.0/), [_CC-by-sa_](http://creativecommons.org/licenses/by-sa/3.0/) copyright, and [_Public Domain_](http://creativecommons.org/about/pdm) markings.
 
 ## Limitations, constraints, requirements...
- * Unless otherwise specified, minimum 7-point font.
+ * Text rendered in fixed-size font.  Unless otherwise specified, smallest fontsize to be 7-point.
+ * Statement of licensed usage:
+   * For CC-by-sa: _Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License_, or equivalent statement.
+   * For CC-by: _Licensed under the Creative Commons Attribution 3.0 (Unported) License_, or equivalent
+   * For Public Domain: _This sheet music has been placed in the public domain by the typesetter_, or equivalent statement.
+   * Not supported yet: [CC0 license](http://creativecommons.org/about/cc0) for original scores.
+ * Copyright year (i.e. _© 2013_) for CC-by or CC-by-sa licenses.
  * Includes the Mutopia information fields:
    * The title _Mutopia Project_, to feature the word _Mutopia_ at no less than _x_ point font.
    * A clickable hyperlink to [http://www.mutopiaproject.org/], either explicit, or associated with the _Mutopia Project_ title.
   * Name of copyright owner: up to _x_ millimeters in length.  Content comes from the _\maintainer_ field.
   * Piece identifier in the format _*Mutopia*-yyyy/mm/dd-xxxx_.  Up to 24 characters and minimum _x_ point font.  Content comes from the _\footer_ field.
-* Copyright year (i.e. _© 2013_) for CC-by or CC-by-sa licenses.
-* Statement of usage for CC-by and CC-by-sa:
-  * Licensed under the Creative Commons Attribution-ShareAlike 3.0 License (Unported)
-  * ....
- * Text rendered with fixed fontsize.
  * Height not to exceed _x_ millimiters.  Width not to exceed _y_ millimeters.
  * Image inclusion (if any) limited to .eps versions from [official CC markers](http://creativecommons.org/about/downloads)
  * Black, white, and shades of gray allowed.  Less than 25% area in reverse contrast (if any).
