@@ -1,11 +1,11 @@
 # Mutopia Project Tagline Redesign
 ## Summary
-Scores from The Mutopia Project use automatically-formatted taglines to display copyright status, cataloging and identifying information, and a statement about usage.
-We've decided it is time to update the current design.
+Scores from The Mutopia Project use automatically-formatted taglines to display copyright status, cataloging and identifying information, and a statement about permitted usage.
+It's time to update the current design!
 ## Objectives of tagline redesign
 * Enhance appearance, clarity, and readability
-* Enhance discreetness
-* Maintain across-the-board usage
+* Enhance discreetness and unobtrusiveness
+* Maintain across-the-board usage for all published pieces (new additions and updates).
 * Maintain support for [_CC-by_](http://creativecommons.org/licenses/by/3.0/), [_CC-by-sa_](http://creativecommons.org/licenses/by-sa/3.0/) copyright, and [_Public Domain_](http://creativecommons.org/about/pdm) markings.
 
 ## Limitations & constraints...
