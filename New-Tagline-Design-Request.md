@@ -23,4 +23,4 @@ We've decided it is time to update the current design.
   * Piece identifier in the format _*Mutopia*-yyyy/mm/dd-xxxx_.  Up to 24 characters and minimum _x_ point font.  Content comes from the _\footer_ field.
  * Height not to exceed _x_ millimiters.  Width not to exceed _y_ millimeters.
  * Image inclusion (if any) limited to .eps versions from [official CC markers](http://creativecommons.org/about/downloads)
- * Black, white, and shades of gray allowed.  Less than 25% area in reverse contrast (if any).
+ * Black, white, and shades of gray allowed.  No more than 25% of tagline area (if any) in reverse contrast (i.e. light-shaded lettering against a dark background fill).
