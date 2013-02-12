@@ -3,9 +3,8 @@
 Scores from The Mutopia Project use automatically-formatted taglines to display copyright status, cataloging and identifying information, and a statement about permitted usage.
 It's time to update the current design!
 ## Objectives of tagline redesign
-* Enhance appearance, clarity, and readability
-* Enhance discreetness and unobtrusiveness
-* Maintain across-the-board usage for all published pieces (new additions and updates).
+* Enhance: appearance, clarity, readability, discreetness, unobtrusiveness, sleekness, branding
+* Maintain across-the-board usage for all Mutopia published pieces.
 * Maintain support for [_CC-by_](http://creativecommons.org/licenses/by/3.0/), [_CC-by-sa_](http://creativecommons.org/licenses/by-sa/3.0/) copyright, and [_Public Domain_](http://creativecommons.org/about/pdm) markings.
 
 ## Limitations & constraints...
@@ -25,3 +24,10 @@ It's time to update the current design!
  * Tagline height not to exceed _x_ millimiters; width not to exceed _y_ millimeters.
  * Image inclusion (if any) limited to .eps versions from [official CC markers](http://creativecommons.org/about/downloads)
  * Black, white, and shades of gray allowed for font color or background fill.  However, no more than 25% of tagline area (if any) in reverse contrast (i.e. light-shaded lettering against a dark background fill).
+
+## How to submit a new tagline proposal
+1. Download the sample file of our current taglines: [2012-mutopia-taglines.ly](https://gist.github.com/dominicus/4759526)
+1. You can also download a PDF sample of all three existing taglines for reference: [2012-mutopia-taglines.pdf](https://docs.google.com/file/d/0Bym2oAyifCxmSG5lNVZ0RGozNms/edit?usp=sharing)
+The following steps require you to have or create a (free) github account:
+1. Once you're ready to submit an alternative tagline for consideration, upload your updated Lilypond code into a [Github Gist](https://gist.github.com/).
+1. 
