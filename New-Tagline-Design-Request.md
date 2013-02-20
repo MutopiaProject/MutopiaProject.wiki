@@ -16,14 +16,14 @@ It's time to update the current design!
    * Not supported yet: [CC0 license](http://creativecommons.org/about/cc0) for original scores.
  * Copyright year (i.e. _© 2013_) for CC-by or CC-by-sa licenses.
  * Includes the Mutopia information fields:
-  * Name of copyright owner: up to _x_ millimeters in length.  Content comes from the _\maintainer_ field.
-  * Piece identifier in the format _*Mutopia*-yyyy/mm/dd-xxxx_.  Up to 24 characters and minimum _x_ point font.  Content comes from the _\footer_ field.
- * The text _Mutopia Project_, to feature the word _Mutopia_ at no less than _x_ point font.
+  * Name of copyright owner: allow for up to 50 mm in length.  Content comes from the _\maintainer_ field.
+  * Piece identifier in the format _*Mutopia*-yyyy/mm/dd-xxxx_.  Up to 24 characters and minimum 8 point font.  Content is from the _\footer_ field.
+ * The text _Mutopia Project_, to feature the word _Mutopia_ at no less than 10 point font.  Stacked or adjacent configurations will be considered.
  * A clickable hyperlink to [http://www.mutopiaproject.org/], either explicit, or associated with the _Mutopia Project_ text.
  * A clickable hyperlink to [http://www.lilypond.org/], either explicit, or associated with _Lilypond_ text.
- * Tagline height not to exceed _x_ millimiters; width not to exceed _y_ millimeters.
+ * Tagline outline height not to exceed 17 mm; width not to exceed 195 millimeters.
  * Image inclusion (if any) limited to .eps versions from [official CC markers](http://creativecommons.org/about/downloads)
- * Black, white, and shades of gray allowed for font color or background fill.  However, no more than 25% of tagline area (if any) in reverse contrast (i.e. light-shaded lettering against a dark background fill).
+ * Black, white, and shades of gray allowed for font color or background fill.  Ideally, <25% of tagline area (if any) in reverse contrast (i.e. light-shaded lettering against a dark background fill).
 
 ## How to submit a new tagline proposal
 1. Download the sample file of our current taglines: [2012-mutopia-taglines.ly](https://gist.github.com/dominicus/4759526)
