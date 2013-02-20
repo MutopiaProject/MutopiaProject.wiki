@@ -20,8 +20,8 @@ It's time to update the current design!
   * Name of copyright owner: allow for up to 50 mm in length.  Content comes from the _\maintainer_ field.
   * Piece identifier in the format _*Mutopia*-yyyy/mm/dd-xxxx_.  Up to 24 characters and minimum 8 point font.  Content is from the _\footer_ field.
  * The text _Mutopia Project_, to feature the word _Mutopia_ at no less than 10 point font.  Stacked or adjacent configurations will be considered.
- * A clickable hyperlink to [http://www.mutopiaproject.org/], either explicit, or associated with the _Mutopia Project_ text.
- * A clickable hyperlink to [http://www.lilypond.org/], either explicit, or associated with _Lilypond_ text.
+ * A clickable hyperlink to [http://www.MutopiaProject.org/], either explicit, or associated with the _Mutopia Project_ text.
+ * A clickable hyperlink to [http://www.LilyPond.org/], either explicit, or associated with _LilyPond_ text.
  * Tagline outline height not to exceed 17 mm; width not to exceed 195 millimeters.
  * Image inclusion (if any) limited to .eps versions from [official CC markers](http://creativecommons.org/about/downloads)
  * Black, white, and shades of gray allowed for font color or background fill.  Ideally, <25% of tagline area (if any) in reverse contrast (i.e. light-shaded lettering against a dark background fill).
