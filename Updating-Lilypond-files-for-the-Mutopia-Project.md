@@ -1,4 +1,3 @@
-
 #Updating Lilypond files for the Mutopia Project
 
 As the Mutopia Project grows, so does the job of maintenance, and
@@ -117,9 +116,9 @@ Mutopia.org for contributions. There are several fields that use
 standard keywords (composer, instrument, etc.) as a default
 (mutopiacomposer, mutopiainstrument, respectively).
 
-+ mutopiacomposer field may need adjustment, especially on older scores
++ mutopiacomposer field may need adjustment, especially on older scores.  Reference: [Mutopia composer code list](https://github.com/chrissawer/The-Mutopia-Project/blob/master/datafiles/composers.dat).
 + mutopiainstrument should be either a single instrument or list of
-instruments separated by commas.
+instruments separated by commas.  Reference: [Mutopia instrument names list](https://github.com/chrissawer/The-Mutopia-Project/blob/master/datafiles/instruments.dat).
 + source, if missing, will become 'Unknown'. If during your editing you
 find a reliable source that matches the original, please put it in.
 + More?
