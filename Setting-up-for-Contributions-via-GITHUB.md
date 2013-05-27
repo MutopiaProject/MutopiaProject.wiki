@@ -92,7 +92,7 @@ $ git push origin update-1  # push branch
 ```
 Notice that the push is to **your** origin, **not** the upstream repository (which you probably don't have push access to anyway.) The above push command copies all the changes you made in _update-1_ and recreates the branch and changes in your GITHUB repository.
 
-**Note for first-timers**: It is important in this workflow **not** to merge your changes into your repository's master.
+**Note for first-timers**: It is important in this workflow **not** to merge the changes in your development branch into your repository's master.
 
 Your last step is to go to your GITHUB account and issue the pull request to The-Mutopia-Project-Master, specifying your branch in the request.
 
@@ -116,6 +116,6 @@ $ git push origin :update-1
 ```
 
 #Notes
-If you were to create, edit, and push another file while you are in the branch you just pushed, a subsequent pull request will cause this edit to be merged with your previous pull request if it is still outstanding. Remember that branches are cheap and making a small set of changes in their own branch will prevent pulls from being merged.
+If you were to create, edit, and push another file while you are in the branch you just pushed, a subsequent pull request will cause this edit to be merged with your previous pull request if it is still outstanding. Remember that branches are cheap and making a small set of changes in a new branch will prevent pulls from being merged.
 
-The advantage to small sets of changes, pushed in branches, is that they can be closed quicker.
+The advantage to small sets of changes, pushed in branches, is that they can be reviewed and closed quicker.
