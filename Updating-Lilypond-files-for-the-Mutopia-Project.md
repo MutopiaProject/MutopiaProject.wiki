@@ -15,6 +15,7 @@ The simple end result of a good update is a Lilypond file that retains
 at a minimum the quality of the original submission and compiles
 cleanly with either of the following releases of Lilypond,
 
+* 2.18.0
 * 2.16.1
 * 2.14.2 (the generically available release packaged for linux)
 
@@ -27,7 +28,9 @@ If you are not the original typesetter we ask you to remember that,
 well, _you are not the original typesetter_. Please don't recreate the
 music in your image. If there is a verifiable error in the original,
 by all means fix it. If you have an issue with how it is typeset, take
-that up with the original typesetter by email.
+that up with the original typesetter by email. If you can simplify or
+adapt the original typesetter's intent with new features, please treat
+the changes as if they might be reviewed by the original typesetter.
 
 ##Requirements
 
