@@ -126,6 +126,20 @@ instruments separated by commas.  Reference: [Mutopia instrument names list](htt
 find a reliable source that matches the original, please put it in.
 + More?
 
+###Removing unused source files
+The folder structure for single source files is:
+```bash
+ftp/-composer-/-opus-/-piece-.ly
+```
+The folder structure for pieces with multiple files is:
+```bash
+ftp/-composer-/-opus-/-piece-lys/-piece-a.ly
+                             .../-piece-b.ly
+                             .../etc...
+```
++ If at the end of your editing work, one or more source file(s) are no longer referenced or used: remove the unneeded source file(s) in the branch.
++ If the editing work consolidates a multi-source file to a single source file: move the single source file to the parent ``` .../-opus-/ ``` folder, and delete the ``` /-piece-lys/ ``` folder from the branch.
+
 ###Random hints, tricks
 
 _n.b., This section requires input from your experience._
