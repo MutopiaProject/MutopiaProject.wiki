@@ -137,8 +137,8 @@ ftp/-composer-/-opus-/-piece-lys/-piece-a.ly
                              .../-piece-b.ly
                              .../etc...
 ```
-+ If at the end of your editing work, one or more source file(s) are no longer referenced or used: remove the unneeded source file(s) in the branch.
-+ If the editing work consolidates a multi-source file to a single source file: move the single source file to the parent ``` .../-opus-/ ``` folder, and delete the ``` /-piece-lys/ ``` folder from the branch.
++ If at the end of your editing work, one or more source file(s) are no longer referenced or used: remove the unneeded source file(s) in the branch using the [```git rm```](http://git-scm.com/docs/git-rm) command.
++ If the editing work consolidates a multi-source file to a single source file: move the single source file to the parent ``` .../-opus-/ ``` folder using the [```git mv```](http://git-scm.com/docs/git-mv) command, and remove the ``` /-piece-lys/ ``` folder from the branch (again, using ```git rm```).
 
 ###Random hints, tricks
 
