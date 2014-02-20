@@ -143,3 +143,8 @@ ftp/-composer-/-opus-/-piece-lys/-piece-a.ly
 ###Random hints, tricks
 
 _n.b., This section requires input from your experience._
+
+####Common problems when using convert-ly
+
++ Old scores could include TeX commands such as \footnotesize in markups. This confuses convert-ly because there exists a lilypond command called \footnote. You can replace the markup with another one using modern syntax and ignore the warning.
++ Relative pitches used to follow different rules at the early lilypond times. Very old scores get converted using the 'oldrelative' feature. The problem is, this feature is no longer supported and convert-ly stops when it finds the keyword. You have to remove the keyword and launch convert-ly again. Then, using the original PDF, check carefully that pitches are correct after a repeated block, and apply octave changes manually if necessary.
