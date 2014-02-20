@@ -150,7 +150,7 @@ _n.b., This section requires input from your experience._
 + Accented characters also used TeX encoding in the past; today the whole file should be encoded as native utf-8.
 + Relative pitches used to follow different rules at the early lilypond times. Very old scores get converted using the `oldrelative` feature. The problem is, this feature is no longer supported and convert-ly stops when it finds the keyword. You have to remove the keyword and launch convert-ly again. Then, using the original PDF, check carefully that pitches are correct after a repeated block, and apply octave changes manually if necessary.
 
-###How to improve an engraving while respecting original typesetter's work
+####How to improve an engraving while respecting original typesetter's work
 
 + Full-bar rests should be entered as `R` rests, so that they get printed as whole rests following the common practice.
 + LilyPond now typesets instrument names centered by default and there is no need to use spaces to hand-align strings in a column. Choose a good indent value for the instruments name column and remove spaces in double-quoted strings.
