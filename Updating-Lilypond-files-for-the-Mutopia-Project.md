@@ -149,6 +149,8 @@ _n.b., This section requires input from your experience._
 + Old scores could include TeX commands such as `\footnotesize` in markups. This confuses convert-ly because there exists a lilypond command called `\footnote`. You can replace the markup with another one using modern syntax and ignore the warning.
 + Accented characters also used TeX encoding in the past; today the whole file should be encoded as native utf-8.
 + Relative pitches used to follow different rules at the early lilypond times. Very old scores get converted using the `oldrelative` feature. The problem is, this feature is no longer supported and convert-ly stops when it finds the keyword. You have to remove the keyword and launch convert-ly again. Then, using the original PDF, check carefully that pitches are correct after a repeated block, and apply octave changes manually if necessary.
++ If you are using Frescobaldi for converting _and_ the "Save convert-ly messages in document" checkbox is set _and_ `convert-ly` stops when it encounters certain keywords such as `\partcombine` or `\oldaddlyrics`, you should remove all messages from first convert-ly session before trying it again. Otherwise, convert-ly will also complain from the keywords found in those messages.
++ `convert-ly` works using regular expressions: problematic keywords should be removed completely or 'destroyed' by inserting spaces like in `% \p artcombine`. The comment mark `%` alone will not be enough to keep convert-ly from finding the string again.
 
 ####How to improve an engraving while respecting original typesetter's work
 
