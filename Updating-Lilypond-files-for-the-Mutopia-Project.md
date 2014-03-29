@@ -126,6 +126,8 @@ instruments separated by commas.  Reference: [Mutopia instrument names list](htt
 find a reliable source that matches the original, please put it in.
 + More?
 
+Note that the `copyright`, `footer`, and `tagline` header elements will be generated automatically, so there is no need to update or edit them manually.
+
 ###Removing unused source files
 The folder structure for single source files is:
 ```bash
