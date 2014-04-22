@@ -118,4 +118,4 @@ $ git push origin :update-1
 #Notes
 If you were to create, edit, and push another file while you are in the branch you just pushed, a subsequent pull request will cause this edit to be merged with your previous pull request if it is still outstanding. Remember that branches are cheap and making a small set of changes in a new branch will prevent pulls from being merged.
 
-The advantage to small sets of changes, pushed in branches, is that they can be reviewed and closed quicker.
+The advantage to small sets of changes, pushed in branches, is that they can be reviewed and closed quicker.  Also, the commit comments are appended to the log of changes in the *View Change History* link of the piece.
