@@ -13,6 +13,7 @@ Examples:
 * Opus with single movement, generated from multiple .ly files [/ftp/BeethovenLv/WoO30/Drei_Equali/Drei_Equali-lys/](https://github.com/chrissawer/The-Mutopia-Project/tree/master/ftp/BeethovenLv/WoO30/Drei_Equali/Drei_Equali-lys)
 * Opus with multiple movements, generated from single .ly [BachJS/BWV988/bwv-988-v02](https://github.com/chrissawer/The-Mutopia-Project/tree/master/ftp/BachJS/BWV988/bwv-988-v02)
 
+
 * Validate the new .ly file compiles without errors/warnings.  See troubleshooting at the end for issues to avoid.
 * *Stage* and *commit* the added folders and file(s).  The following commit message for a new piece would be adequate:    
     `initial release of Op24`    
