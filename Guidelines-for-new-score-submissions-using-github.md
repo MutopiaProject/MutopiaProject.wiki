@@ -25,5 +25,5 @@ Examples:
 * One branch, one pull-request, for each PieceID.
 
 ## Special considerations and troubleshooting
- * When the composer of the new pieceID cannot be found under the `./ftp/...` folder, it's because your piece is the first one we'll catalogue.  You have many options at this point: submit your piece via email (easy), request the creation of the composer folder via email.
+ * When the composer of the new pieceID cannot be found under the `./ftp/...` folder, it's because your piece is the first one we'll catalogue.  You have options at this point: submit your piece via email instead of github (easy), request the creation of the composer folder via email (thank you!).
  * If, after submitting a *Pull-Request*, you realize the need to correct your submission, you may switch your local repository to the corresponding *branch*, make the update, and commit it with an appropriate message referring to your incremental fix.  The additional commit will be added to your pending Pull-Request.
