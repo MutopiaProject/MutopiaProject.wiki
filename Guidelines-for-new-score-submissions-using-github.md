@@ -5,7 +5,7 @@ This document covers the workflow and useful guidelines to submit a new score fo
 
 ## Overview process (draft)
 * Create a new *branch* in your local forked repository (i.e. "mozart-kv545-mov1").  As a general guideline, one branch per piece.
-* Create a new folder for the new piece within the /ftp/ folder.  Mutopia content tree is organized as `../ftp/composer/opus/movement`.  When a work (opus) has multiple movements (or parts), separate folders for each movement (or part) are defined.
+* Create a new folder for the new piece within the `./ftp/...` folder.  Mutopia content tree is organized as `../ftp/composer/opus/movement`.  When a work (opus) has multiple movements (or parts), separate folders for each movement (or part) are defined.
 * Copy the new source files into the appropriate subfolder in the forked repository.  If the PDF for the new piece will be generated from a single .ly file, copy the .ly file into the movement subfolder (or opus subfolder, if the work consists of a single movement).  If multiple dependent files are used to generate the new piece, add a subfolder named "xxxx-lys" under the opus (or movement) subfolder.  
 
 Examples:
@@ -19,7 +19,11 @@ Examples:
     `initial release of Op24`    
     `(Jane Doe)`    
 * *Push* the local branch to your github forked repository.
+* Your work is finished in the local branch.  At this point, _it's a best practice to switch your local repository to your `master` branch_, or to another branch not associated with a pending Pull-Request.  (Why? while a *Pull-Request* is pending merge by the Mutopia github admin, any additional commits done while on the local *branch* will be transmitted and included in the pending Pull-Request associated to that branch in github.  While this is a nice feature for last-minute corrections, it's more frequently a source of unintended mistakes)
 * Visit your forked repository in github, and select the new *branch*
-* Launch a *Pull-Request* for your new *branch*.  One branch and one pull-request for each PieceID.
+* Launch a *Pull-Request* for your new *branch*.  If the *Pull-Request* fulfills an issue on our issue-tracker, you should add a reference to the issue number in your *Pull-Request* message (i.e. `Closes #2110`, or `Fixes #4`).
+* One branch, one pull-request, for each PieceID.
 
-## Troubleshooting
+## Special considerations and troubleshooting
+ * When the composer of the new pieceID cannot be found under the `./ftp/...` folder, it's because your piece is the first one we'll catalogue.  You have many options at this point: submit your piece via email (easy), request the creation of the composer folder via email.
+ * If, after submitting a *Pull-Request*, you realize the need to correct your submission, you may switch your local repository to the corresponding *branch*, make the update, and commit it with an appropriate message referring to your incremental fix.  The additional commit will be added to your pending Pull-Request.
