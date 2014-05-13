@@ -20,7 +20,7 @@ Bar checks (`|`) are simply good practice. You can argue that they aren't needed
 Bar number checks are a little more contentious. Having had the experience of updating a score that had inaccurate bar numbers in comments, I would argue that at least the `\barNumberCheck` performs an actual check.
 
 ###The mbreak variable
-This simple definition can be very useful when transcribing. Insert it where the measures break on the source from which you are transcribing and later you can redefine it to empty (mbreak={}) to allow lilypond to break naturally.
+This simple definition can be very useful when transcribing. Insert it where the measures break on the source from which you are transcribing.  Later you can redefine it to empty (mbreak={}) to allow LilyPond to decide where to insert staff and page breaks.
 
 ```code
 mbreak = {\break}
@@ -106,6 +106,6 @@ Here are a few notes on what was added to the header:
 * The `mutopiacomposer` was added by finding TarregaF in Mutopia's [list of composers](http://www.mutopiaproject.org/contribute.html). If you don't find the name and you believe the composer meets the licensing qualifications then add the name using the proscribed format (capitalized surname followed by an uppercase first initial) and the name can be added to the list.
 * The `mutopiainstrument` is used with a name from the list of instruments. Alternatively, the `instrument` tag could have been used but apparently the transcriber doesn't like how LilyPond process that particular tag for a solo instrument.
 * It is very important that the value for the `license` tag match the [Mutopia list](http://www.mutopiaproject.org/contribute.html).
-* The `source` tag should be verbatim from the publisher's page of the source you are using.
+* The `source` tag should be verbatim from the publisher's page of the source you are using.  At a minimum, include the publisher and, were available, the year of publication.
 
 _n.b. Article in progress, please feel free to help_
