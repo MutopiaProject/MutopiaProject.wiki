@@ -4,7 +4,7 @@
 The process of updating using GIT/GITHUB is fairly straightforward. Since you cannot write directly into The Mutopia Project repository, you fork your own copy, and then use GIT on your local machine to clone (reproduce) that repository on your home computer. The cloning process will recreate the entire directory hierarchy of the project. You then make edits locally, check them in, and when you are done you push them to your forked GITHUB repository. Once this is done you make a request to The-Mutopia-Project to pull your changes into the project's master repository.
 
 ## Prerequisites
-1. A GITHUB account. This provides you with some storage and the ability to access our repository.
+1. A [GITHUB account](https://github.com/join). This provides you with some storage and the ability to access our repository.
 2. A home machine with [GIT](http://git-scm.com/) installed.
 3. Some amount of working space. Mutopia is growing but currently it is less than 100MB.
 
