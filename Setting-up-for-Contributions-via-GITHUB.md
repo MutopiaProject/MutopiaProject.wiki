@@ -5,7 +5,7 @@ The process of updating using GIT/GITHUB is fairly straightforward. Since you ca
 
 ## Prerequisites
 1. A GITHUB account. This provides you with some storage and the ability to access our repository.
-2. A home machine with GIT installed.
+2. A home machine with [GIT](http://git-scm.com/) installed.
 3. Some amount of working space. Mutopia is growing but currently it is less than 100MB.
 
 # Setting Up
