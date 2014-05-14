@@ -1,4 +1,4 @@
-This document covers the workflow and useful guidelines to submit a new score for publication using github.  To complete this process, you need [a local fork of our repository](https://github.com/chrissawer/The-Mutopia-Project/wiki/Setting-up-for-Contributions-via-GITHUB#prerequisites).
+This document covers the workflow and useful guidelines to submit a new score for publication using github.  To complete this process, you need [a local fork of the Mutopia repository](https://github.com/chrissawer/The-Mutopia-Project/wiki/Setting-up-for-Contributions-via-GITHUB#prerequisites).
 
 ## Definition
 *PieceID* is a unique identifier assigned to each unit of music (score, movement, or piece) in Mutopia.  Each *PieceID* resides in one specific subfolder under the `.../ftp/` top-level folder.  A *PieceID* is composed of one or more LilyPond .ly files needed to generate one letter-sized PDF, one A4-sized PDF, and one or more .midi files.  When multiple files are used to generate a PieceID, dependent files must be *included* using relative paths, and all relative paths must be at the same subfolder level as the PieceID, or in subfolders under the PieceID.
