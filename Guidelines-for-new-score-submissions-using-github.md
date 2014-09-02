@@ -21,7 +21,7 @@ Examples:
 * *Push* the local branch to your github forked repository.
 * Your work is finished in the local branch.  At this point, _it's a best practice to switch your local repository to your `master` branch_, or to another branch not associated with a pending Pull-Request.  (Why? while a *Pull-Request* is pending merge by the Mutopia github admin, any additional commits done while on the local *branch* will be transmitted and included in the pending Pull-Request associated to that branch in github.  While this is a nice feature for last-minute corrections, it's more frequently a source of unintended mistakes)
 * Visit your forked repository in github, and select the new *branch*
-* Launch a *Pull-Request* for your new *branch*.  If the *Pull-Request* fulfills an issue on our issue-tracker, you should add a reference to the issue number in your *Pull-Request* message (i.e. `Closes #2110`, or `Fixes #4`).
+* Launch a *Pull-Request* for your new *branch*.  If the *Pull-Request* fulfills an issue on our issue-tracker, you should add a reference to the issue number either on the commit message or in your *Pull-Request* message (i.e. `Closes #2110`, or `Fixes #4`).
 * One branch, one pull-request, for each PieceID.
 
 ## Special considerations and troubleshooting
