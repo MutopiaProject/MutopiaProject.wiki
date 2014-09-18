@@ -77,10 +77,16 @@ The first _git checkout_ command simply switches to the master, the second does 
 Once you are _in_ a branch, all of the work you do is visible only in that branch. If you decide against the changes, you can simply delete the branch. If the work gets complicated or something else comes up you can create another branch off the master and work on that without affecting the update-1 branch. Once you have completed your work, you commit your file into the branch of your repository:
 
 ```bash
-$ git commit whatever.ly
+$ git add whatever.ly
+$ git commit
 ```
 
-You will be prompted to enter a message to describe your changes.
+You will be prompted to enter a message to describe your changes.  You may find it easier to supply the message when you make the commit, like this: 
+
+```bash
+$ git add whatever.ly
+$ git commit -m "This is the commit message"
+```
 
 ###Pushing
 After committing, the update-1 branch in your repository now contains your changes. (If you discover you need to make more changes, just repeat the edit-test-commit loop.) To prepare for getting your changes into the Mutopia Project master, you must first get them into your forked repository. This is done using the _git push_ command:
