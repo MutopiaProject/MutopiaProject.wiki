@@ -33,6 +33,30 @@ upper = \relative c' {
   % ...
 ```
 
+If you need perfect control, you can define the line and page breaks in a separate voice and disable any breaking action from LilyPond:
+
+```code
+music = \relative c' { real music here }
+manuscript = {
+  \repeat unfold 6 { s1*4 \break }
+  \pageBreak
+  \repeat unfold 4 {s1*3 \break }
+  ...
+}
+
+\score {
+  << \music \manuscript >>
+  \layout {
+    \context {
+      \Score
+      \override NonMusicalPaperColumn.line-break-permission = ##f
+      \override NonMusicalPaperColumn.page-break-permission = ##f
+    }
+  }
+}
+
+```
+
 ###Separate structure from content
 Think of structure as how your sheet music looks and content as the music itself. The idea here is that you can make the LilyPond music entry more readable if all it contains is music.
 
