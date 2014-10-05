@@ -33,19 +33,11 @@ upper = \relative c' {
   % ...
 ```
 
-If you need perfect control, you can define the line and page breaks in a separate voice and disable any breaking action from LilyPond:
+Sometimes LilyPond ignore manual line or page breaks. Put this ``\override`` commands in the ``\layout`` of the score block and comment it when you've finished entering the notes from the manuscript:
 
 ```code
-music = \relative c' { real music here }
-manuscript = {
-  \repeat unfold 6 { s1*4 \break }
-  \pageBreak
-  \repeat unfold 4 {s1*3 \break }
-  ...
-}
-
 \score {
-  << \music \manuscript >>
+  ...
   \layout {
     \context {
       \Score
