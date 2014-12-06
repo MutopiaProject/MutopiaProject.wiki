@@ -1,4 +1,4 @@
-This document covers the workflow and useful guidelines to submit a new score for publication using github.  To complete this process, you need [a local fork of the Mutopia repository](https://github.com/chrissawer/The-Mutopia-Project/wiki/Setting-up-for-Contributions-via-GITHUB#prerequisites).
+This document covers the workflow and useful guidelines to submit a new score for publication using github.  To complete this process, you need [a local fork of the Mutopia repository](https://github.com/MutopiaProject/MutopiaProject/wiki/Setting-up-for-Contributions-via-GITHUB#prerequisites).
 
 ## Definitions
 The *pieceID* is a unique identifier assigned to each unit of music (score, movement, or piece) in Mutopia.  Each *piece* resides in a specific subfolder under the `./ftp/...` top-level folder tree.  A *piece* is composed of one or more LilyPond source files used to generate the PDF versions of the piece (in A4 and letter paper sizes), and one (or more) .midi file(s) covering the music in the PDF version.  When multiple files are used to generate a *piece*, dependent files must be *\include*d using relative folder paths.  Relative paths for *\include*d source file(s) must be at the same subfolder level assigned to the *piece*, or in its subfolder(s).
@@ -9,9 +9,9 @@ The *pieceID* is a unique identifier assigned to each unit of music (score, move
 * Copy the new source files into the appropriate subfolder in the forked repository.  If the PDF for the new piece will be generated from a single .ly file, copy the .ly file into the movement subfolder (or opus subfolder, if the work consists of a single movement).  If multiple dependent files are used to generate the new piece, add a subfolder named "xxxx-lys" under the opus (or movement) subfolder.  
 
 Examples:
-* Opus with single movement, generated from single .ly [/ChopinFF/O66/chopin_fantaisie-impromptu](https://github.com/chrissawer/The-Mutopia-Project/tree/master/ftp/ChopinFF/O66/chopin_fantaisie-impromptu)
-* Opus with single movement, generated from multiple .ly files [/ftp/BeethovenLv/WoO30/Drei_Equali/Drei_Equali-lys/](https://github.com/chrissawer/The-Mutopia-Project/tree/master/ftp/BeethovenLv/WoO30/Drei_Equali/Drei_Equali-lys)
-* Opus with multiple movements, generated from single .ly [BachJS/BWV988/bwv-988-v02](https://github.com/chrissawer/The-Mutopia-Project/tree/master/ftp/BachJS/BWV988/bwv-988-v02)
+* Opus with single movement, generated from single .ly [/ChopinFF/O66/chopin_fantaisie-impromptu](https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/ChopinFF/O66/chopin_fantaisie-impromptu)
+* Opus with single movement, generated from multiple .ly files [/ftp/BeethovenLv/WoO30/Drei_Equali/Drei_Equali-lys/](https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/BeethovenLv/WoO30/Drei_Equali/Drei_Equali-lys)
+* Opus with multiple movements, generated from single .ly [BachJS/BWV988/bwv-988-v02](https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/BachJS/BWV988/bwv-988-v02)
 
 
 * Validate the new .ly file compiles without errors/warnings.  See troubleshooting at the end for issues to avoid.
