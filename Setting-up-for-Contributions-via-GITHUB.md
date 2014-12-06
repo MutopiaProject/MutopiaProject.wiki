@@ -1,5 +1,5 @@
 # Introduction
-[GIT](git-scm.org) is a source code management system (SCM) and GITHUB is a web-based tool for managing and sharing GIT repositories. SCM's are typically used for managing software projects but, due to the text-based nature of Lilypond, they work very nicely for this project. GITHUB help pages offer a substantial orientation to help you get started. This document is about a specific workflow for The Mutopia Project.
+[GIT](git-scm.org) is a source code management system (SCM) and GITHUB is a web-based tool for managing and sharing GIT repositories. SCM's are typically used for managing software projects but, due to the text-based nature of Lilypond, they work very nicely for this project. GITHUB help pages offer a substantial orientation to help you get started. This document is about a specific workflow for the Mutopia Project.
 
 The process of updating using GIT/GITHUB is fairly straightforward. Since you cannot write directly into The Mutopia Project repository, you fork your own copy, and then use GIT on your local machine to clone (reproduce) that repository on your home computer. The cloning process will recreate the entire directory hierarchy of the project. You then make edits locally, check them in, and when you are done you push them to your forked GITHUB repository. Once this is done you make a request to The-Mutopia-Project to pull your changes into the project's master repository.
 
@@ -89,18 +89,17 @@ $ git commit -m "This is the commit message"
 ```
 
 ###Pushing
-After committing, the update-1 branch in your repository now contains your changes. (If you discover you need to make more changes, just repeat the edit-test-commit loop.) To prepare for getting your changes into the Mutopia Project master, you must first get them into your forked repository. This is done using the _git push_ command:
+After committing, the update-1 branch in your repository now contains your changes. (If you discover you need to make more changes, just repeat the edit-test-commit loop.) To prepare for getting your changes into the MutopiaProject master, you must first get them into your forked repository. This is done using the _git push_ command:
 
 ```bash
 $ git branch -v             # list branches
-$ git checkout update-1     # move into branch if necessary
 $ git push origin update-1  # push branch
 ```
 Notice that the push is to **your** origin, **not** the upstream repository (which you probably don't have push access to anyway.) The above push command copies all the changes you made in _update-1_ and recreates the branch and changes in your GITHUB repository.
 
 **Note for first-timers**: It is important in this workflow **not** to merge the changes in your development branch into your repository's master.
 
-Your last step is to go to your GITHUB account and issue the pull request to The-Mutopia-Project-Master, specifying your branch in the request.
+Your last step is to go to your GITHUB account and issue the pull request to the MutopiaProject master, specifying your branch in the request.
 
 All done. Thanks!
 
