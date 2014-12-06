@@ -11,14 +11,14 @@ The process of updating using GIT/GITHUB is fairly straightforward. Since you ca
 # Setting Up
 
 ## Fork the repository
-[See this GITHUB article](https://help.github.com/articles/fork-a-repo) as a reference to create a fork of [The Mutopia Project](https://github.com/chrissawer/The-Mutopia-Project) repository.
+[See this GITHUB article](https://help.github.com/articles/fork-a-repo) as a reference to create a fork of the [Mutopia Project](git@github.com:MutopiaProject/MutopiaProject.git) repository.
 
 ## Create your local repository
-The _git clone_ command is used to create a local copy of your fork. The following command creates a clone in a folder called _devo_.
+The _git clone_ command is used to create a local copy of your fork. The following command creates a clone in a folder called _mp_.
 
 ```bash
-$ git clone https://github.com/<your-name>/The-Mutopia-Project.git devo
-$ cd devo/The-Mutopia-Project
+$ git clone git@github.com:<your-user-name>/MutopiaProject.git mp
+$ cd mp
 ```
 
 The clone process may take some time depending on the speed of your internet connection. Note that your repository URL is available from your fork page on GITHUB.
@@ -38,14 +38,14 @@ $ git config --global user.email "johndoe at whatever dot com"
 ```
 
 When you created your clone, it automatically created a _remote_ called _origin_ that will be used later
-when you need to _push_ your changes to GITHUB. To _fetch_ changes in The-Mutopia-Project master repository, you need to create an _upstream remote_:
+when you need to _push_ your changes to GITHUB. To _fetch_ changes in the MutopiaProject master repository, you need to create an _upstream_ remote:
 
 ```bash
-$ git remote add upstream https://github.com/chrissawer/The-Mutopia-Project.git
+$ git remote add upstream git@github.com:MutopiaProject/MutopiaProject.git
 $ git remote -v # list your remotes
-origin	git@github.com:glenl/The-Mutopia-Project.git (fetch)
-origin	git@github.com:glenl/The-Mutopia-Project.git (push)
-upstream	git@github.com:chrissawer/The-Mutopia-Project.git (fetch)
+origin	git@github.com:<your-user-name>/MutopiaProject.git (fetch)
+origin	git@github.com:<your-user-name>/MutopiaProject.git (push)
+upstream	git@github.com:MutopiaProject/MutopiaProject.git (fetch)
 ```
 
 #The Workflow
