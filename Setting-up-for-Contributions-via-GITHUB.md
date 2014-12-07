@@ -53,7 +53,7 @@ Each time you work on a score or a set of scores, you should follow this workflo
 
 ![Mutopia Workflow](https://raw.github.com/glenl/mutils/master/images/mu_workflow.png)
 
-The first step (**A**) is to synchronize your repository's master with the The-Mutopia-Project master. A _topic branch_ is then created (**B**) so your work can take place separately from the master branch. While working in a branch you make whatever file changes you need to make (**C**), committing all your changes when done. You then (**D**) push your branch to your fork on GITHUB and finish by (**E**) submitting a pull request, designating your topic branch as the source.
+The first step (**A**) is to synchronize your repository's master with the the MutopiaProject master. A _topic branch_ is then created (**B**) so your work can take place separately from the master branch. While working in a branch you make whatever file changes you need to make (**C**), committing all your changes when done. You then (**D**) push your branch to your fork on GITHUB and submit a pull request. The last step is for the MutopiaProject admin team to process the pull request (**E**).
 
 ##Synchronize with your local repository
 Make sure you are in your master branch (not one of your topic branches), and fetch any upstream changes:
