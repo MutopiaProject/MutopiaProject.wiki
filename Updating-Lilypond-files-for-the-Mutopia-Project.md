@@ -156,6 +156,7 @@ _n.b., This section requires input from your experience._
 
 ####How to improve an engraving while respecting original typesetter's work
 
++ Review the intent of scheme functions and code overrides. Research for commands that may now be available to accomplish the original typesetting intent.  Examples: chord double slurs, trill spanners.
 + Full-bar rests should be entered as `R` rests, so that they get printed as whole rests following the common practice.
 + LilyPond now typesets instrument names centered by default and there is no need to use spaces to hand-align strings in a column. Choose a good indent value for the instruments name column and remove spaces in double-quoted strings.
 + It is better to use variables to reuse music than copy+paste blocks of code. This improves readability. A lot can be gained by using tags to reuse music blocks that only contain slight differences.
