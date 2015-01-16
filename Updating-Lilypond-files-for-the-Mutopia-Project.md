@@ -165,3 +165,4 @@ _n.b., This section requires input from your experience._
 + A parenthesized marking is now better achieved by the `\parenthesize` command.
 + LilyPond now supports nested staff groups. If the source (where known) has e.g. a curly brace joining two staves, you can use it in addition to the main staff group.
 + Some indications like _cresc._, _dim._, _poco rit._ etc. are commonly typeset on italics. Some very old Mutopia scores do not use italics at all.
++ Consider searching for commands identified during `convert-ly` update with the prefix `deprecated*`.  Recoding these to current syntax if possible.
