@@ -4,6 +4,7 @@ Please read these detailed instructions on how to contribute to Mutopia:
 
 - [[Setting up for Contributions using GITHUB|Setting-up-for-Contributions-via-GITHUB]]: first setup of Github and basic workflow.
 - [[LilyPond code: best practices for new submissions|LilyPond-code:-best-practices-for-new-submissions]]: conventions for the lilypond input.
+- [[Sample LilyPond templates for new score submissions|http://www.mutopiaproject.org/contrib/templates/]]
 - [[Guidelines for new score submissions using github|Guidelines-for-new-score-submissions-using-github]]: best practices on how to add a new piece through Github.
 - [[Updating Lilypond files for the Mutopia Project|Updating-Lilypond-files-for-the-Mutopia-Project]]: tips and tricks about upgrading existing pieces to newer versions of LilyPond.
 
