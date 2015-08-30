@@ -154,6 +154,10 @@ _n.b., This section requires input from your experience._
 + `convert-ly` works using regular expressions: problematic keywords should be removed completely or 'destroyed' by inserting spaces like in `% \p artcombine`. The comment mark `%` alone will not be enough to keep convert-ly from finding the string again.
 + For files at version 1.8 or earlier (per [this](http://lilypond.org/doc/v2.18/Documentation/changes/index.html)): Relative pitches used to follow different rules in the early lilypond times. These very old scores get converted using the `oldrelative` feature. The problem is, this feature is no longer supported and convert-ly stops when it finds the keyword. You have to remove the keyword and launch convert-ly again. Then, using the original PDF, check carefully that pitches are correct after a repeated block, and apply octave changes manually if necessary.
 
+####Other common problems
+
++ programming error: Impossible or ambiguous (de)crescendo in MIDI – this can be fixed with an omitted DynamicText.  For example: `{ \once \omit DynamicText c'1 \mf c' \> c' c' \! }`  Leave a comment to explain the reason.
+
 ####How to improve an engraving while respecting original typesetter's work
 
 + Review the intent of scheme functions and code overrides. Research for commands that may now be available to accomplish the original typesetting intent.  Examples: chord double slurs, trill spanners.
