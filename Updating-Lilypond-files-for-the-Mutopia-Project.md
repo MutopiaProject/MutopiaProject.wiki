@@ -11,13 +11,12 @@ mechanics of maintenance.
 
 ##The goal of your update session
 
-The simple end result of a good update is a Lilypond file that retains
+The simple end result of a good update is a LilyPond file that retains
 at a minimum the quality of the original submission and compiles
-cleanly with either of the following releases of Lilypond,
+cleanly with either of the following releases of LilyPond,
 
 * 2.18.0
-* 2.16.1
-* 2.14.2 (the generically available release packaged for linux)
+* 2.16.2 (the generically available release packaged for linux)
 
 Remember that what we have to do on the archival side of this project
 is to try and build over a thousand pieces of music. You will have an
@@ -40,7 +39,7 @@ the changes as if they might be reviewed by the original typesetter.
 
 #The Mechanics of updating music for Mutopia
 
-Updating lilypond files that are not your own can be challenging. I
+Updating LilyPond files that are not your own can be challenging. I
 would recommend sticking with your music for the instrument you are
 comfortable with and then try other scores when you are familiar with
 the process.
@@ -53,7 +52,7 @@ cloned repository.
 
 ##Early steps
 
-The first and most obvious step is to have lilypond do some heavy
+The first and most obvious step is to have LilyPond do some heavy
 lifting for you. The convert-ly utility will do its best to up-rev the
 score. On very old files it will convert the file encoding to UTF-8.
 
@@ -72,7 +71,7 @@ $ git checkout score.ly
 
 If there were errors from convert-ly, it didn't write an output
 file. The most common error that prevents conversion is a lack of
-\version variable in the lilypond file. If this happens, try to take a
+\version variable in the LilyPond file. If this happens, try to take a
 guess at an old version using this command,
 
 ```bash
@@ -82,7 +81,7 @@ $ convert-ly --edit --from 1.14.0
 ```
 
 If there are warnings the convert-ly utility managed to generate a
-valid lilypond file but it will very likely need some work. The
+valid LilyPond file but it will very likely need some work. The
 convert-ly process will annotate issues in the source for you but it
 would be a good idea to make a note of the warnings.
 
@@ -93,7 +92,7 @@ $ git diff score.ly
 
 ###Now for the hard part
 
-When you have lilypond creating a PDF for you, you have gotten far
+When you have LilyPond creating a PDF for you, you have gotten far
 enough to inspect the score in a PDF viewer and compare it to the
 existing PDF for that score on Mutopia. If there are differences that
 appear to be correct musically, compare the file against the source
@@ -114,8 +113,9 @@ $ java Mutopia -c score.ly
 
 The details of getting a java run-time environment, setup,
 etc., are beyond the scope of this article. If you don't have java,
-you will simply have to this check visually. Review the rules at
-Mutopia.org for contributions. There are several fields that use
+you will simply have to do this check visually. Review the rules at
+[Mutopia.org for contributions](http://www.mutopiaproject.org/contribute.html).
+There are several fields that use
 standard keywords (composer, instrument, etc.) as a default
 (mutopiacomposer, mutopiainstrument, respectively).
 
@@ -156,7 +156,7 @@ _n.b., This section requires input from your experience._
 
 ####Other common problems
 
-+ programming error: Impossible or ambiguous (de)crescendo in MIDI – this can be fixed with an omitted DynamicText.  For example: `{ \once \omit DynamicText c'1 \mf c' \> c' c' \! }`  Leave a comment to explain the reason.
++ programming error: Impossible or ambiguous (de)crescendo in MIDI – this can be fixed with an omitted DynamicText to set a hidden start for the dynamics.  For example: `{ \once \omit DynamicText c'1 \mf c' \> c' c' \! }`  Leave a comment to explain the reason.
 
 ####How to improve an engraving while respecting original typesetter's work
 
