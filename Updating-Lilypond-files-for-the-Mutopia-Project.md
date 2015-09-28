@@ -15,7 +15,7 @@ The simple end result of a good update is a LilyPond file that retains
 at a minimum the quality of the original submission and compiles
 cleanly with either of the following releases of LilyPond,
 
-* 2.18.0
+* 2.18.2
 * 2.16.2 (the generically available release packaged for linux)
 
 Remember that what we have to do on the archival side of this project
