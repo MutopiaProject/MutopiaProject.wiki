@@ -1,0 +1,5 @@
+There are many repositories of sheet music online.  When identifying the source to use for typesetting a future submission to Mutopia, **it's your responsibility to validate the specific work you intend to select is in the public domain**.
+
+* [International Music Score Library Project](http://imslp.org/)
+* [Italian Library Online](http://www.internetculturale.it/)
+* [Public Domain Sherpa](http://www.publicdomainsherpa.com/free-sheet-music.html)
