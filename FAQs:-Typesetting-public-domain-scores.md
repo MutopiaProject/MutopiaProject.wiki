@@ -1,5 +1,5 @@
 ### What sources may I use for typesetting?
-The sources you use need to be in the [Public Domain](http://imslp.org/wiki/IMSLP:Copyright_Made_Simple) worldwide.
+The sources you use need to be in the <a href="http://imslp.org/wiki/IMSLP:Copyright_Made_Simple" target="_blank">Public Domain</a> worldwide.
 ### Where can I find Public Domain sources online?
 Visit our [[list of online sources of public domain sheet music|public-domain-sources]].
 ### Do I need to match the source?  May I implement changes to the music I typeset?
