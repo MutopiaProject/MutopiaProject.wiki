@@ -70,7 +70,7 @@ $ git checkout -b vocal-part    # a new branch for the vocal part
 $ # collaborate: add, edit, commit, review, commit, etc.
 $ git push origin vocal-part
 ```
-At this point your files in the branch **vocal-part** have been pushed to the **owner**'s repository your next step is to create a pull request. You may have already done this with other MutopiaProject files and it is the same here with one exception --- you want to request your changes to be pulled into the **hymn** branch of the owner's repository (the default is **master**).
+At this point your files in the branch **vocal-part** have been pushed to the **owner**'s repository and your next step is to create a pull request. You may have already done this with other MutopiaProject files and it is the same here with one exception --- you want to request your that changes be pulled into the **hymn** branch of the owner's repository (the default is **master**).
 
 [ image needed here ]
 
@@ -78,6 +78,7 @@ At this point your files in the branch **vocal-part** have been pushed to the **
 A pull request is a request to merge changes from one branch into another. Simple as that. GITHUB will warn you if there are conflicts that will cause merging but, if you are careful with your process, you will not have to merge. (Especially since merge resolution isn't covered in this wiki!) You will get a pull request by email with a link to view it on GITHUB and, prior to pushing the big *Merge* button you should review these changes,
 * Check the from- and into- branches so you don't accidentally merge into your **master** branch. In this scenario it should show a request to merge from **collaborator**/vocal-part into **hymn**.
 * Check for merges or additional work you might have to do.
+* Check the number of files, diffs, etc.
 * Check that your collaborator didn't do anything fishy. You have the right to reject the pull request.
 
 Once you, the **owner**, have processed the pull request you are now in the situation where the parent repository is out of sync with your cloned repository. No worries,
