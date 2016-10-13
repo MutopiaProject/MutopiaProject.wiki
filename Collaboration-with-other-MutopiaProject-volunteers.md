@@ -38,12 +38,14 @@ $ git checkout -b hymn
 $ # add and commit the folders and files for the hymn project
 $ git push origin hymn
 ```
-The first two commands simply make sure you start with the **master** branch, that it is current with the **parent** repository (typically called **upstream** in our suggested configuration). The ``push`` command to **master** branch on your **origin** remote insures that your clone is synchronized with GITHUB. Finally, the ``checkout -b`` command creates the branch **hymn** and moves you into that branch. After committing files for the project, the branch is pushed to the origin branch on GITHUB.
+The first two commands simply make sure you start with the **master** branch, that it is current with the **parent** repository (typically called **upstream** in our suggested configuration). The ``push`` command to **master** branch on your **origin** remote insures that your clone is synchronized with GITHUB. Finally, the ``checkout -b`` command creates the branch **hymn** and moves you into that branch. After committing files for the project, the branch is pushed to the origin remote on GITHUB.
 
 ## **Collaborator** repository branch setup
-The **collaborator** will need to clone the **owner** repository specifically for this shared project --- you cannot simply work within your main clone of the MutopiaProject. You can do this either with SSH or HTTPS using the *Clone or download* button in the **owner**'s GITHUB account to copy the appropriate link,
+The **collaborator** will need to clone the **owner** repository specifically for this shared project --- you cannot simply work within your main clone of the MutopiaProject. You can do this with either SSH or HTTPS using the *Clone or download* button in the **owner**'s GITHUB account. After copying the link to the clipboard,
 ```bash
 $ git clone <paste-link-from-clipboard> hymn-project
+$ # or use xclip if you have a scrollwheel posing as a pasting button:
+$ git clone `xclip -sel clipboard -o` hymn-project
 ```
 Here we have named our cloned repository **hymn-project** it should automatically create a remote called **origin** for you. This scenario does not use an **upstream** branch. The next step for the collaborator is to obtain the **hymn** branch into your clone.
 ```bash
