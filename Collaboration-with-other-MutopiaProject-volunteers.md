@@ -19,7 +19,7 @@ To describe the suggested process, we use git on the command line on the local m
 ### Allowing collaboration
 A forked repository has a special link with the parent repository. As the owner of the fork, you can push changes and, when a pull request is made and processed, those changes will be merged from the fork into the parent repository. These repositories are public and any GITHUB user can clone your repository in a read-only fashion. They cannot push changes to your repository without your express permission. There is an element of trust and you should feel free to revoke that trust if that trust is violated.
 
-To make collaboration possible, the **owner** <a href="https://help.github.com/articles/inviting-collaborators-to-a-personal-repository/" target="_blank">invites the volunteer to be a collaborator to their fork</a> on GITHUB,
+To make collaboration possible, the **owner** [invites the volunteer to be a collaborator to their fork](https://help.github.com/articles/inviting-collaborators-to-a-personal-repository/) on GITHUB,
 * select your forked repository
 * select *Settings*
 * select *Collaborators* (it will prompt you for your username and password)
