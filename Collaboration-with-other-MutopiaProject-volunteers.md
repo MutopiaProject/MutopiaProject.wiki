@@ -1,26 +1,26 @@
 # A use case: basic collaboration
 You are transcribing a hymn, a piece for organ and vocals, and have started work on the organ transcription. Another user volunteers to transcribe the vocals. The development scenario described here allows you to use a branch in your cloned repository to share your work with your volunteer.
 
-## Prerequites
+## Prerequisites
 * You have read [[Setting up for Contributions using GITHUB|Setting-up-for-Contributions-via-GITHUB]]
-* You have a repository that has been forked from the [MutopiaProject](https://github.com/MutopiaProject/MutopiaProject) master branch.
+* You have a GITHUB repository that has been forked from the [MutopiaProject](https://github.com/MutopiaProject/MutopiaProject) master branch.
 * You have cloned the repository on your local machine.
-* You have a **upstream** remote pointing to [MutopiaProject](https://github.com/MutopiaProject/MutopiaProject).
-* You have a **origin** remote pointing to your forked repository on GITHUB.
+* Your clone has its **upstream** remote pointing to [MutopiaProject](https://github.com/MutopiaProject/MutopiaProject).
+* Your clone has its **origin** remote pointing to your forked repository on GITHUB.
 
 ### Definitions
 To describe the suggested process, we use git on the command line on the local machine and GITHUB commands to pull contributed changes into the owner's repository. Here are some definitions we'll use throughout the discussion,
 
 * **parent** - the repository from which all forks in this discussion originate ([MutopiaProject](https://github.com/MutopiaProject/MutopiaProject))
-* **owner** - the person who owns the repository and the topic branch that will be used for sharing.
-* **collaborator** - the volunteer, the person contributing to your repository
-* **origin** - the name of the GITHUB remote to which both **owner** and **collaborator** can push changes.
+* **owner** - the person who owns the forked repository and the topic branch that will be used for sharing.
+* **collaborator** - the volunteer, the person contributing to the forked repository
+* **origin** - the GITHUB remote to which both **owner** and **collaborator** can push changes.
 
 ### Allowing collaboration
-A forked repository has a special link with the main repository. As the owner of the fork, you can push changes and, when a pull request is made and processed, those changes will be merged from the fork into the parent repository. These repositories are public and any GITHUB user can clone your repository in a read-only fashion. They cannot push changes to your repository without your express permission. There is an element of trust and you should feel free to revoke that trust if that trust is violated.
+A forked repository has a special link with the parent repository. As the owner of the fork, you can push changes and, when a pull request is made and processed, those changes will be merged from the fork into the parent repository. These repositories are public and any GITHUB user can clone your repository in a read-only fashion. They cannot push changes to your repository without your express permission. There is an element of trust and you should feel free to revoke that trust if that trust is violated.
 
-To make collaboration possible, the **owner** names the volunteer as a collaborator on GITHUB,
-* select your repository
+To make collaboration possible, the **owner** <a href="https://help.github.com/articles/inviting-collaborators-to-a-personal-repository/" target="_blank">invites the volunteer to be a collaborator to their fork</a> on GITHUB,
+* select your forked repository
 * select *Settings*
 * select *Collaborators* (it will prompt you for your username and password)
 * enter the GITHUB username of your collaborator
