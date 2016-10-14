@@ -17,7 +17,7 @@ To describe the suggested process, we use git on the command line on the local m
 * **origin** - the GITHUB remote to which both **owner** and **collaborator** can push changes.
 
 ### Allowing collaboration
-A forked repository has a special link with the parent repository. As the owner of the fork, you can push changes and, when a pull request is made and processed, those changes will be merged from the fork into the parent repository. These repositories are public and any GITHUB user can clone your repository in a read-only fashion. They cannot push changes to your repository without your express permission. There is an element of trust and you should feel free to revoke that trust if that trust is violated.
+A forked repository has a special link with the **parent** repository. As the owner of the fork, you can push changes and, when a pull request is made and processed, those changes will be merged from the fork into the parent repository. These repositories are public and any GITHUB user can clone your repository in a read-only fashion. They cannot push changes to your repository without your express permission. There is an element of trust and you should feel free to revoke that trust if that trust is violated.
 
 To make collaboration possible, the **owner** [invites the volunteer to be a collaborator to their fork](https://help.github.com/articles/inviting-collaborators-to-a-personal-repository/) on GITHUB,
 * select your forked repository
@@ -77,8 +77,9 @@ At this point your files in the branch **vocal-part** have been pushed to the **
 [ image needed here ]
 
 ## For the owner: pulling the changes
-A pull request is a request to merge changes from one branch into another. Simple as that. GITHUB will warn you if there are conflicts that will cause merging but, if you are careful with your process, you will not have to merge. (Especially since merge resolution isn't covered in this wiki!) You will get a pull request by email with a link to view it on GITHUB and, prior to pushing the big *Merge* button you should review these changes,
-* Check the from- and into- branches so you don't accidentally merge into your **master** branch. In this scenario it should show a request to merge from **collaborator**/vocal-part into **hymn**.
+A pull request is a request to merge changes from one branch into another. Simple as that. GITHUB will warn you if merging the pull request would cause conflicts.  If you are careful with your process, you will never see such warning. (Unfortunately merge resolution isn't covered in this wiki!) You will get a pull request by email with a link to view it on GITHUB and, prior to pushing the big *Merge* button you should review these changes,
+
+* Check the from- and into- branches so you don't accidentally merge into your **master** branch. In this scenario it should show a request to merge from **collaborator**/vocal-part into **owner**/hymn.
 * Check for merges or additional work you might have to do.
 * Check the number of files, diffs, etc.
 * Check that your collaborator didn't do anything fishy. You have the right to reject the pull request.
