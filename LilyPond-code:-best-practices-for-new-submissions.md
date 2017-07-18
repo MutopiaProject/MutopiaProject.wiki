@@ -1,10 +1,10 @@
-#Introduction
+# Introduction
 
 Throughout the Mutopia Project archive you will find many different LilyPond styles. What is the best style? The question came up on mutopia-discuss recently and I decided to review those emails and put some of the comments in here. There are probably no set of style rules that define a perfect lilyPond document and it may be that this article makes recommendations which aren't your style. The goal is readability and maintainability.
 
-##The basics
+## The basics
 
-###One measure per line
+### One measure per line
 Part of the reasoning is that it makes it easier for maintainers to find measures, but it also makes it easier to visualize the measure. If you are working on polyphonic music where one voice is absent for many measures, consider breaking this rule with the help of a `\barNumberCheck`:
 
 ```code
@@ -14,12 +14,12 @@ s1*4 |
 c2 c2 |
 ```
 
-###Bar and bar number checks
+### Bar and bar number checks
 Bar checks (`|`) are simply good practice. You can argue that they aren't needed in the 4-bar silent passage above but in general it keeps accidents from happening.
 
 Bar number checks are a little more contentious. Having had the experience of updating a score that had inaccurate bar numbers in comments, I would argue that at least the `\barNumberCheck` performs an actual check.
 
-###The mbreak variable
+### The mbreak variable
 This simple definition can be very useful when transcribing. Insert it where the measures break on the source from which you are transcribing.  Later you can redefine it to empty (mbreak={}) to allow LilyPond to decide where to insert staff and page breaks.
 
 ```code
@@ -49,7 +49,7 @@ Sometimes LilyPond ignore manual line or page breaks. Put this ``\override`` com
 
 ```
 
-###Separate structure from content
+### Separate structure from content
 Think of structure as how your sheet music looks and content as the music itself. The idea here is that you can make the LilyPond music entry more readable if all it contains is music.
 
 ```code
@@ -77,12 +77,12 @@ upperVoice = \relative c {
 ```
 If you change your mind later, you are not editing music to change the rehearsal mark format or the font size for the `dolce` markup.
 
-##The Mutopia Header
+## The Mutopia Header
 If you are like me you have only the necessary information in your header --- title, composer, opus number, and maybe a subtitle. Some contributors will use just about all of the [header tags supported by LilyPond](http://lilypond.org/doc/v2.18/Documentation/notation/creating-titles-headers-and-footers). The Mutopia publishing process is designed so that the contributor's header information is respected in the published work and, at the same time, provide consistent and clear titling and searching on the web-site.
 
 Mutopia provides concise information on what tags are needed for publication on its [How to Contribute page](http://www.mutopiaproject.org/contribute.html). This section will provide some practical examples to give you an idea of how Mutopia uses the header.
 
-###For the Minimalist
+### For the Minimalist
 The first example shows the type of header I usually start with --- all I care about is describing the piece and I worry about submission details later.
 
 ```code
