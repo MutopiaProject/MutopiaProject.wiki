@@ -1,4 +1,4 @@
-#Updating Lilypond files for the Mutopia Project
+# Updating Lilypond files for the Mutopia Project
 
 As the Mutopia Project grows, so does the job of maintenance, and
 maintenance is easier if all the Mutopia files stay as current as
@@ -9,7 +9,7 @@ use as few Lilypond releases as possible.
 This wiki article hopes to give you some idea of the goals, requirements, and
 mechanics of maintenance.
 
-##The goal of your update session
+## The goal of your update session
 
 The simple end result of a good update is a LilyPond file that retains
 at a minimum the quality of the original submission and compiles
@@ -31,13 +31,13 @@ that up with the original typesetter by email. If you can simplify or
 adapt the original typesetter's intent with new features, please treat
 the changes as if they might be reviewed by the original typesetter.
 
-##Requirements
+## Requirements
 
 * UTF-8 capable editor
 * A GITHUB account and local git application
 * [Optional] A copy of _Music Notation, A Manual of Modern Practice_, by Gardner Read.
 
-#The Mechanics of updating music for Mutopia
+# The Mechanics of updating music for Mutopia
 
 Updating LilyPond files that are not your own can be challenging. I
 would recommend sticking with your music for the instrument you are
@@ -50,7 +50,7 @@ please feel free to modify this article with your experience.
 The following steps assume you are working within a branch of your
 cloned repository.
 
-##Early steps
+## Early steps
 
 The first and most obvious step is to have LilyPond do some heavy
 lifting for you. The convert-ly utility will do its best to up-rev the
@@ -66,7 +66,7 @@ repository, if you need to revert the file back to its original you
 can use the following command:
 
 ```bash
-$ git checkout score.ly
+$ git checkout -- score.ly
 ```
 
 If there were errors from convert-ly, it didn't write an output
@@ -90,7 +90,7 @@ Use git to see what convert-ly has done for you:
 $ git diff score.ly
 ```
 
-###Now for the hard part
+### Now for the hard part
 
 When you have LilyPond creating a PDF for you, you have gotten far
 enough to inspect the score in a PDF viewer and compare it to the
@@ -100,7 +100,7 @@ or, if no source, a respected scan from IMSLP. Occasionally you get
 lucky and the visual comparison will be perfect but the older the file
 the unluckier you will be.
 
-###Mutopia headers
+### Mutopia headers
 
 Even if it compiles cleanly and looks like the original, you should
 still check the Mutopia header elements before you commit your
@@ -128,10 +128,12 @@ find a reliable source that matches the original, please put it in.
 
 Note that the `copyright`, `footer`, and `tagline` header elements will be deleted and re-generated automatically as part of the merging and publishing of a pull request, so there is no need to update or edit them manually.
 
-###Removing unused source files
+### Removing unused source files
 The folder structure for single source files is:
 ```bash
-ftp/-composer-/-opus-/-piece-.ly
+ftp/-composer-/-opus-/-piece-/-piece-.ly
+or if no opus,
+ftp/-composer-/-piece-/-piece-.ly
 ```
 The folder structure for pieces with multiple files is:
 ```bash
@@ -142,11 +144,11 @@ ftp/-composer-/-opus-/-piece-lys/-piece-a.ly
 + If at the end of your editing work, one or more source file(s) are no longer referenced or used: remove the unneeded source file(s) in the branch using the [```git rm```](http://git-scm.com/docs/git-rm) command.
 + If the editing work consolidates a multi-source file to a single source file: move the single source file to the parent ``` .../-opus-/ ``` folder using the [```git mv```](http://git-scm.com/docs/git-mv) command, and remove the ``` /-piece-lys/ ``` folder from the branch (again, using ```git rm```).
 
-###Random hints, tricks
+### Random hints, tricks
 
 _n.b., This section requires input from your experience._
 
-####Common problems when using convert-ly
+#### Common problems when using convert-ly
 
 + Old scores could include TeX commands such as `\footnotesize` in markups. This confuses convert-ly because there exists a lilypond command called `\footnote`. You can replace the markup with another one using modern syntax and ignore the warning.
 + Accented characters also used TeX encoding in the past; today the whole file should be encoded as native utf-8.
@@ -154,11 +156,11 @@ _n.b., This section requires input from your experience._
 + `convert-ly` works using regular expressions: problematic keywords should be removed completely or 'destroyed' by inserting spaces like in `% \p artcombine`. The comment mark `%` alone will not be enough to keep convert-ly from finding the string again.
 + For files at version 1.8 or earlier (per [this](http://lilypond.org/doc/v2.18/Documentation/changes/index.html)): Relative pitches used to follow different rules in the early lilypond times. These very old scores get converted using the `oldrelative` feature. The problem is, this feature is no longer supported and convert-ly stops when it finds the keyword. You have to remove the keyword and launch convert-ly again. Then, using the original PDF, check carefully that pitches are correct after a repeated block, and apply octave changes manually if necessary.
 
-####Other common problems
+#### Other common problems
 
 + programming error: Impossible or ambiguous (de)crescendo in MIDI – this can be fixed with an omitted DynamicText to set a hidden start for the dynamics.  For example: `{ \once \omit DynamicText c'1 \mf c' \> c' c' \! }`  Leave a comment to explain the reason.
 
-####How to improve an engraving while respecting original typesetter's work
+#### How to improve an engraving while respecting original typesetter's work
 
 + Review the intent of scheme functions and code overrides. Research for commands that may now be available to accomplish the original typesetting intent.  Examples: chord double slurs, trill spanners.
 + Full-bar rests should be entered as `R` rests, so that they get printed as whole rests following the common practice.
