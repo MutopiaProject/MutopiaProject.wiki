@@ -8,6 +8,7 @@ Please read these detailed instructions on how to contribute to Mutopia:
 - [[Guidelines for new score submissions using github|Guidelines-for-new-score-submissions-using-github]]: best practices on how to add a new piece through Github.
 - [[Updating Lilypond files for the Mutopia Project|Updating-Lilypond-files-for-the-Mutopia-Project]]: tips and tricks about upgrading existing pieces to newer versions of LilyPond.
 - [[Typesetting FAQs|FAQs: Typesetting public domain scores]]
+- [[Fixing GIT|When things go wrong in GIT]]
 
 Useful guides on music notation:
 - [Music typesetting guidelines and online notation references (IMSLP)] (http://imslp.org/wiki/IMSLP:Typesetting_Guidelines)
