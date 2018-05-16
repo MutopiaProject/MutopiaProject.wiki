@@ -5,7 +5,7 @@ You don't have to give up, but the clone of your repository is just that. You ca
 
 If you haven't pushed your changes from your local cloned repository to githu:
  1. Rename your local repository folder
- 2. re-clone a new local repository (see [Setting up for Contribution via GITHUB](https://github.com/MutopiaProject/MutopiaProject/wiki/Setting-up-for-Contributions-via-GITHUB)
+ 2. re-clone a new local repository (see [Setting up for Contribution via GITHUB](https://github.com/MutopiaProject/MutopiaProject/wiki/Setting-up-for-Contributions-via-GITHUB).)
 
 If you have pushed changes to your forked repository in github, it might be easiest to remove that repository and re-fork before cloning:
  1. Log into your GITHUB account
@@ -95,5 +95,6 @@ b1e1781e Add Mutopia footer
 We have said it is bad. Here is what will happen. When we process your pull request we will modify the header elements. New files will get additional elements, updates will have those elements updated. Other elements may be modified so that our entry looks consistent. For example, if you have defined a fancy title with your favorite font, we will define a `mutopiaTitle` element with a title so that it will match the rest of our archive. After building and reviewing these are merged into the master.
 
 Now let's say you made you changes in your master branch, made a pull request, and we have dutifully processed it. The upstream master (MutopiaProject) now differs from your local master because of our changes. If you were to update your repository (`git pull upstream master`) it would require a merge operation because of those differences. This would not have happened if you had used a separate branch.
+
 ---
 _Have you fixed something you think belongs here? Add a section and describe your solution._
