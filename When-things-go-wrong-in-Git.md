@@ -18,33 +18,37 @@ If you have pushed changes to your forked repository in github, it might be easi
 Again, before deleting, make sure you have no outstanding pull requests against this repository.
 
 # Accidentally committing into the master branch
-This happens often and is quite easy to fix. Just to get you oriented, if I do a simple log of a clean repository it will look something like this,
-```
-glenl@lola:~/work/mu$ git log --oneline
+This happens often and is easy to fix. Just to get you oriented, if I do a simple log of a clean repository it will look something like this,
+```bash
+glenl@lola:~/work/mu$ git log --oneline -2   # Just the first 2 lines
 d7ee7c9a (HEAD -> master, upstream/master, upstream/HEAD, origin/master) Correct 22 -> 23
 b1e1781e Add Mutopia footer
-... etc ...
 ```
 The very latest commit into the repository is also the HEAD and it matches both upstream and origin master branches. The comment to the right is the commit message from the latest change. If I were to create a test file and commit, it would look like this,
-```
+```bash
+# create a file in the master branch
 glenl@lola:~/work/mu$ cat >foo.txt
 This is only a test.
+^d
+# add and commit
 glenl@lola:~/work/mu$ git add foo.txt
 glenl@lola:~/work/mu$ git commit -m testing foo.txt
 [master 78d14d6a] testing
  1 file changed, 1 insertion(+)
  create mode 100644 foo.txt
-glenl@lola:~/work/mu$ git log --oneline
+# now HEAD points to the commit we just made
+glenl@lola:~/work/mu$ git log --oneline -3
 78d14d6a (HEAD -> master) testing
 d7ee7c9a (upstream/master, upstream/HEAD, origin/master) Correct 22 -> 23
 b1e1781e Add Mutopia footer
 ```
-The numbers to the left of the commit entries are called SHA's which is a hashed value that uniquely identifies the commit. You can see that the HEAD is now pointing the new commit (`78d14d6a`) and no longer matches origin or upstream. What you want to do is undo this commit and make it like it was before you committed the file.
-```
+The number to the left of the log entry is called a SHA-1 hash, usually abbreviated to just SHA, which is a hashed checksum that uniquely identifies the commit. You can see that the HEAD is now pointing the new commit (`78d14d6a`) and no longer matches origin or upstream. What you want to do is undo this commit and make it like it was before you committed the file.
+```bash
+# d7ee7c9a is taken from the log entry, it is where we started.
 glenl@lola:~/work/mu$ git reset --soft d7ee7c9a
 ```
 The reset command moves the HEAD back to the given commit location defined by the SHA. The `--soft` option tells git not to lose the file. If you were to look at the status, you should have this,
-```
+```bash
 glenl@lola:~/work/mu$ git status
 On branch master
 Your branch is up to date with 'upstream/master'.
@@ -55,7 +59,7 @@ Changes to be committed:
         new file:   foo.txt
 ```
 It is still staged to commit and that can be fixed by doing what the status message tells us,
-```
+```bash
 glenl@lola:~/work/mu$ git reset HEAD foo.txt
 glenl@lola:~/work/mu$ git status
 On branch master
@@ -67,7 +71,7 @@ Untracked files:
         foo.txt
 ```
 Now the errant file is no longer tracked and we are free to create a new branch and commit properly,
-```
+```bash
 glenl@lola:~/work/mu$ git checkout -b foo-branch
 Switched to a new branch 'foo-branch'
 glenl@lola:~/work/mu$ git add foo.txt
@@ -76,25 +80,25 @@ glenl@lola:~/work/mu$ git commit -m 'finally foo' foo.txt
  1 file changed, 1 insertion(+)
  create mode 100644 foo.txt
 
-glenl@lola:~/work/mu$ git log --oneline
+glenl@lola:~/work/mu$ git log --oneline -3
 2f69ff48 (HEAD -> foo-branch) finally foo
 d7ee7c9a (upstream/master, upstream/HEAD, origin/master, master) Correct 22 -> 23
 b1e1781e Add Mutopia footer
 ```
 HEAD is pointing to the branch we have checked out (`foo-branch`). Now that all files are committed into our branch, when you switch back to your master and look at the log it is as clean as it was to begin with. You have essentially freed your file from the GIT entanglement.
-```
+```bash
 glenl@lola:~/work/mu$ git checkout master
 Switched to branch 'master'
 Your branch is up to date with 'upstream/master'.
-glenl@lola:~/work/mu$ git log --oneline
+glenl@lola:~/work/mu$ git log --oneline -2
 d7ee7c9a (HEAD -> master, upstream/master, upstream/HEAD, origin/master) Correct 22 -> 23
 b1e1781e Add Mutopia footer
 ```
 ## What happens if you use the master branch for a pull request
 
-We have said it is bad. Here is what will happen. When we process your pull request we will modify the header elements. New files will get additional elements, updates will have those elements updated. Other elements may be modified so that our entry looks consistent. For example, if you have defined a fancy title with your favorite font, we will define a `mutopiaTitle` element with a title so that it will match the rest of our archive. After building and reviewing these are merged into the master.
+We have said it is bad. Here is what will happen. When we process your pull request we will modify the header elements. New files will get additional header elements (copyright footers, etc.), updates will have those header elements updated. Other elements may be modified so that the entry looks consistent on the website. For example, if you have defined a fancy title with your favorite font we will define a `mutopiaTitle` element that will match the rest of our archive. After building and reviewing, the contributed files and their changes are merged into the master branch.
 
-Now let's say you made you changes in your master branch, made a pull request, and we have dutifully processed it. The upstream master (MutopiaProject) now differs from your local master because of our changes. If you were to update your repository (`git pull upstream master`) it would require a merge operation because of those differences. This would not have happened if you had used a separate branch.
+Now let's say you made your changes in your master branch, made a pull request, and we have dutifully processed it. The upstream master (MutopiaProject) now differs from your local master because of our changes. If you were to update your repository (`git pull upstream master`) it would require a merge operation because of those differences. This would not have happened if you had used a separate branch.
 
 ---
 _Have you fixed something you think belongs here? Add a section and describe your solution._
