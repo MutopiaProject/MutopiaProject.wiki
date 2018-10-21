@@ -61,12 +61,30 @@ $ convert-ly score.ly
 $ convert-ly --edit score.ly   # to modify in-place
 ```
 
+You can update multiple files at once, for example all the files in current directory:
+
+```bash
+$ convert-ly *.ly
+```
+
+or all the files recursively from a certain directory:
+
+```bash
+$ find ftp/CarulliF -name '*.ly' -exec convert-ly --edit '{}' \;
+```
+
 **A Quick GIT Note:** Since you are working in a branch of your cloned
 repository, if you need to revert the file back to its original you
 can use the following command:
 
 ```bash
 $ git checkout -- score.ly
+```
+
+In case you want to revert *multiple* files located in different subdirectories, use the `*` wildcard:
+
+```bash
+$ git checkout -- ftp/CarulliF/*
 ```
 
 If there were errors from convert-ly, it didn't write an output
