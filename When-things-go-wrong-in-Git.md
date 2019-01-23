@@ -96,7 +96,9 @@ b1e1781e Add Mutopia footer
 ```
 ## What happens if you use the master branch for a pull request
 
-We have said it is bad. Here is what will happen. When we process your pull request we will modify the header elements. New files will get additional header elements (copyright footers, etc.), updates will have those header elements updated. Other elements may be modified so that the entry looks consistent on the website. For example, if you have defined a fancy title with your favorite font we will define a `mutopiaTitle` element that will match the rest of our archive. After building and reviewing, the contributed files and their changes are merged into the master branch.
+We have said it is bad. Here is what will happen.
+
+When we process your pull request we will modify the header elements. New submissions will get additional header elements (copyright footers, etc.), updates will have those header elements updated. Other elements may be modified so that the entry looks consistent on the website. For example, if you have defined a fancy title with your favorite font we will define a `mutopiaTitle` element that will match the rest of our archive. After building and reviewing, the contributed files and their changes are merged into the master branch.
 
 Now let's say you made your changes in your master branch, made a pull request, and we have dutifully processed it. The upstream master (MutopiaProject) now differs from your local master because of our changes. If you were to update your repository (`git pull upstream master`) it would require a merge operation because of those differences. This would not have happened if you had used a separate branch.
 
