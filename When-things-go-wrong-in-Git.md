@@ -3,7 +3,7 @@ We've all done it. We are musicians first, git aficionados seventh or seventeent
 # You can always start over
 You don't have to give up, but the clone of your repository is just that. You can always start over. All that you really have to pay attention to is that you don't lose any of your work.
 
-If you haven't pushed your changes from your local cloned repository to githu:
+If you haven't pushed your changes from your local cloned repository to github:
  1. Rename your local repository folder
  2. re-clone a new local repository (see [Setting up for Contribution via GITHUB](https://github.com/MutopiaProject/MutopiaProject/wiki/Setting-up-for-Contributions-via-GITHUB).)
 
