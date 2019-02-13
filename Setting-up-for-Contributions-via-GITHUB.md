@@ -48,14 +48,14 @@ origin	git@github.com:<your-user-name>/MutopiaProject.git (push)
 upstream	git@github.com:MutopiaProject/MutopiaProject.git (fetch)
 ```
 
-#The Workflow
+# The Workflow
 Each time you work on a score or a set of scores, you should follow this workflow:
 
 ![Mutopia Workflow](https://raw.github.com/glenl/mutils/master/images/mu_workflow.png)
 
 The first step (**A**) is to synchronize your repository's master with the the MutopiaProject master. A _topic branch_ is then created (**B**) so your work can take place separately from the master branch. While working in a branch you make whatever file changes you need to make (**C**), committing all your changes when done. You then (**D**) push your branch to your fork on GITHUB and submit a pull request. The last step is for the MutopiaProject admin team to process the pull request (**E**).
 
-##Synchronize with your local repository
+## Synchronize with your local repository
 Make sure you are in your master branch (not one of your topic branches), and fetch any upstream changes:
 
 ```bash
@@ -64,7 +64,7 @@ $ git fetch upstream
 $ git merge upstream/master
 ```
 
-##Create a topic branch for your work
+## Create a topic branch for your work
 
 ```bash
 $ git checkout master
@@ -88,7 +88,7 @@ $ git add whatever.ly
 $ git commit -m "This is the commit message"
 ```
 
-###Pushing
+### Pushing
 After committing, the update-1 branch in your repository now contains your changes. (If you discover you need to make more changes, just repeat the edit-test-commit loop.) To prepare for getting your changes into the MutopiaProject master, you must first get them into your forked repository. This is done using the _git push_ command:
 
 ```bash
@@ -103,10 +103,10 @@ Your last step is to go to your GITHUB account and issue the pull request to the
 
 All done. Thanks!
 
-##Cleaning up
+## Cleaning up
 Once your pull request has been reviewed and processed, your changes will be merged into The-Mutopia-Project master repository. The next time you synchronize your repository master with the project repository (the first step of our workflow), your processed changes will be pulled into your local repository.
 
-###Deleting your topic branch
+### Deleting your topic branch
 Obviously destructive, it is recommended that you keep the branch around until the pull request has been processed.
 
 The first step is to delete the local topic branch,
@@ -120,7 +120,7 @@ Then to delete the branch on your GITHUB repository,
 $ git push origin :update-1
 ```
 
-#Notes
+# Notes
 If you were to create, edit, and push another file while you are in the branch you just pushed, a subsequent pull request will cause this edit to be merged with your previous pull request if it is still outstanding. Remember that branches are cheap and making a small set of changes in a new branch will prevent pulls from being merged.
 
 The advantage to small sets of changes, pushed in branches, is that they can be reviewed and closed quicker.  Also, the commit comments are appended to the log of changes in the *View Change History* link of the piece.
