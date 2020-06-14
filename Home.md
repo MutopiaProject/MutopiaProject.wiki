@@ -11,6 +11,6 @@ Please read these detailed instructions on how to contribute to Mutopia:
 - [[Fixing GIT|When things go wrong in GIT]]
 
 Useful guides on music notation:
-- [Music typesetting guidelines and online notation references (IMSLP)] (http://imslp.org/wiki/IMSLP:Typesetting_Guidelines)
+- [Music typesetting guidelines and online notation references (IMSLP)](http://imslp.org/wiki/IMSLP:Typesetting_Guidelines)
 - [More context and guidelines from IMSLP](http://imslpjournal.org/new-imslp-music-typesetting-guidelines/)
 - [Dictionary of Music Notation](https://archive.org/details/EssentialDictionaryOfMusicNotation)
