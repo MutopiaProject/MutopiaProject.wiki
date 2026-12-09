@@ -7,6 +7,7 @@ Please read these detailed instructions on how to contribute to Mutopia:
 - [[Sample LilyPond templates for new score submissions|http://www.mutopiaproject.org/contrib/templates/]]
 - [[Guidelines for new score submissions using github|Guidelines-for-new-score-submissions-using-github]]: best practices on how to add a new piece through Github.
 - [[Updating Lilypond files for the Mutopia Project|Updating-Lilypond-files-for-the-Mutopia-Project]]: tips and tricks about upgrading existing pieces to newer versions of LilyPond.
+- [[MIDI tips for typesetters|MIDI-tips-for-typesetters]]: the minimum a submission needs for usable MIDI output, and ways to improve it.
 - [[Typesetting FAQs|FAQs: Typesetting public domain scores]]
 - [[Fixing GIT|When things go wrong in GIT]]
 
